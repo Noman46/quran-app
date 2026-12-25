@@ -7,46 +7,61 @@ import 'package:quran_app/data/quran_api.dart';
 
 // Copied from the API character for character: the order of the vowel marks
 // matters, and retyping the Arabic does not preserve it.
-const _bismillah = '\u0628\u0650\u0633\u0652\u0645\u0650 \u0671\u0644\u0644\u0651\u064E\u0647\u0650 \u0671\u0644\u0631\u0651\u064E\u062D\u0652\u0645\u064E\u0670\u0646\u0650 \u0671\u0644\u0631\u0651\u064E\u062D\u0650\u064A\u0645\u0650';
+const _bismillah =
+    '\u0628\u0650\u0633\u0652\u0645\u0650 \u0671\u0644\u0644\u0651\u064E\u0647\u0650 \u0671\u0644\u0631\u0651\u064E\u062D\u0652\u0645\u064E\u0670\u0646\u0650 \u0671\u0644\u0631\u0651\u064E\u062D\u0650\u064A\u0645\u0650';
 const _mulkStart = '\u062A\u064E\u0628\u064E\u0670\u0631\u064E\u0643\u064E \u0671\u0644\u0651\u064E\u0630\u0650\u0649';
-const _tinFirstVerse = '\u0628\u0651\u0650\u0633\u0652\u0645\u0650 \u0671\u0644\u0644\u0651\u064E\u0647\u0650 \u0671\u0644\u0631\u0651\u064E\u062D\u0652\u0645\u064E\u0670\u0646\u0650 \u0671\u0644\u0631\u0651\u064E\u062D\u0650\u064A\u0645\u0650 \u0648\u064E\u0671\u0644\u062A\u0651\u0650\u064A\u0646\u0650 \u0648\u064E\u0671\u0644\u0632\u0651\u064E\u064A\u0652\u062A\u064F\u0648\u0646\u0650';
-const _tinStart = '\u0648\u064E\u0671\u0644\u062A\u0651\u0650\u064A\u0646\u0650 \u0648\u064E\u0671\u0644\u0632\u0651\u064E\u064A\u0652\u062A\u064F\u0648\u0646\u0650';
+const _tinFirstVerse =
+    '\u0628\u0651\u0650\u0633\u0652\u0645\u0650 \u0671\u0644\u0644\u0651\u064E\u0647\u0650 \u0671\u0644\u0631\u0651\u064E\u062D\u0652\u0645\u064E\u0670\u0646\u0650 \u0671\u0644\u0631\u0651\u064E\u062D\u0650\u064A\u0645\u0650 \u0648\u064E\u0671\u0644\u062A\u0651\u0650\u064A\u0646\u0650 \u0648\u064E\u0671\u0644\u0632\u0651\u064E\u064A\u0652\u062A\u064F\u0648\u0646\u0650';
+const _tinStart =
+    '\u0648\u064E\u0671\u0644\u062A\u0651\u0650\u064A\u0646\u0650 \u0648\u064E\u0671\u0644\u0632\u0651\u064E\u064A\u0652\u062A\u064F\u0648\u0646\u0650';
 
 Map<String, dynamic> _edition(String id, List<int> numbers, {String Function(int)? text, bool audio = false}) => {
-      'edition': {'identifier': id},
-      'ayahs': [
-        for (final n in numbers)
-          {
-            'numberInSurah': n,
-            'text': text?.call(n) ?? 't$n',
-            if (audio) 'audio': 'https://cdn.example/$id/$n.mp3',
-          },
-      ],
-    };
+  'edition': {'identifier': id},
+  'ayahs': [
+    for (final n in numbers)
+      {'numberInSurah': n, 'text': text?.call(n) ?? 't$n', if (audio) 'audio': 'https://cdn.example/$id/$n.mp3'},
+  ],
+};
 
 /// A fake API serving a three-verse surah, and 1:1 for the Bismillah.
 QuranApi _api({List<int> voiceNumbers = const [1, 2, 3], String firstVerse = '$_bismillah $_mulkStart'}) {
-  return QuranApi(MockClient((req) async {
-    final List<Map<String, dynamic>> data;
-    // The reciter is the third edition asked for.
-    final reciter = req.url.pathSegments.last.split(',')[2];
-    if (req.url.path.contains('/ayah/1:1/')) {
-      data = [
-        {'edition': {'identifier': 'quran-uthmani'}, 'text': '\ufeff$_bismillah'},
-        {'edition': {'identifier': 'en.sahih'}, 'text': 'In the name of Allah'},
-        {'edition': {'identifier': reciter}, 'text': '', 'audio': 'https://cdn.example/$reciter/b.mp3'},
-        {'edition': {'identifier': 'en.walk'}, 'text': '', 'audio': 'https://cdn.example/en.walk/b.mp3'},
-      ];
-    } else {
-      data = [
-        _edition('quran-uthmani', [1, 2, 3], text: (n) => n == 1 ? firstVerse : 'a$n'),
-        _edition('en.sahih', [1, 2, 3], text: (n) => 'e$n'),
-        _edition(reciter, [1, 2, 3], audio: true),
-        _edition('en.walk', voiceNumbers, audio: true),
-      ];
-    }
-    return http.Response.bytes(utf8.encode(jsonEncode({'code': 200, 'data': data})), 200);
-  }));
+  return QuranApi(
+    MockClient((req) async {
+      final List<Map<String, dynamic>> data;
+      // The reciter is the third edition asked for.
+      final reciter = req.url.pathSegments.last.split(',')[2];
+      if (req.url.path.contains('/ayah/1:1/')) {
+        data = [
+          {
+            'edition': {'identifier': 'quran-uthmani'},
+            'text': '\ufeff$_bismillah',
+          },
+          {
+            'edition': {'identifier': 'en.sahih'},
+            'text': 'In the name of Allah',
+          },
+          {
+            'edition': {'identifier': reciter},
+            'text': '',
+            'audio': 'https://cdn.example/$reciter/b.mp3',
+          },
+          {
+            'edition': {'identifier': 'en.walk'},
+            'text': '',
+            'audio': 'https://cdn.example/en.walk/b.mp3',
+          },
+        ];
+      } else {
+        data = [
+          _edition('quran-uthmani', [1, 2, 3], text: (n) => n == 1 ? firstVerse : 'a$n'),
+          _edition('en.sahih', [1, 2, 3], text: (n) => 'e$n'),
+          _edition(reciter, [1, 2, 3], audio: true),
+          _edition('en.walk', voiceNumbers, audio: true),
+        ];
+      }
+      return http.Response.bytes(utf8.encode(jsonEncode({'code': 200, 'data': data})), 200);
+    }),
+  );
 }
 
 void main() {
@@ -68,7 +83,10 @@ void main() {
 
   test('Al-Fatihah and At-Tawbah get no extra Bismillah', () async {
     expect((await _api(firstVerse: _bismillah).fetchVerses(1)).map((v) => v.number), [1, 2, 3]);
-    expect((await _api(firstVerse: 'بَرَآءَةٌۭ مِّنَ ٱللَّهِ').fetchVerses(9)).first.arabic, 'بَرَآءَةٌۭ مِّنَ ٱللَّهِ');
+    expect(
+      (await _api(firstVerse: 'بَرَآءَةٌۭ مِّنَ ٱللَّهِ').fetchVerses(9)).first.arabic,
+      'بَرَآءَةٌۭ مِّنَ ٱللَّهِ',
+    );
   });
 
   test('refuses a surah whose audio does not line up with its text', () {

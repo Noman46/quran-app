@@ -1,13 +1,12 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/models.dart';
+import '../features/my/my_memorization.dart';
 import 'providers.dart';
 
 /// Memorization progress of every surah: surah number to (verse number to
 /// status). Only numbered verses count; the opening Bismillah does not.
-final progressProvider = NotifierProvider<ProgressController, Map<int, Map<int, MemoryStatus>>>(
-  ProgressController.new,
-);
+final progressProvider = NotifierProvider<ProgressController, Map<int, Map<int, MemoryStatus>>>(ProgressController.new);
 
 class ProgressController extends Notifier<Map<int, Map<int, MemoryStatus>>> {
   static const _surahCount = 114;
@@ -33,6 +32,7 @@ class ProgressController extends Notifier<Map<int, Map<int, MemoryStatus>>> {
       }
     }
     ref.read(localStoreProvider).saveProgress(surah, updated);
+    if (status != null) ref.read(myMemorizationProvider.notifier).touch(surah);
     state = {...state, surah: updated}..removeWhere((_, p) => p.isEmpty);
   }
 
@@ -54,5 +54,21 @@ extension SurahProgressOf on Map<int, Map<int, MemoryStatus>> {
     final p = this[surah] ?? const {};
     final memorized = p.values.where((s) => s == MemoryStatus.memorized).length;
     return (memorized: memorized, learning: p.length - memorized);
+  }
+
+  /// The progress of verses [first] to [last] of [surah] only.
+  SurahProgress ofVerses(int surah, int first, int last) {
+    final p = this[surah] ?? const {};
+    var memorized = 0, learning = 0;
+    for (var v = first; v <= last; v++) {
+      switch (p[v]) {
+        case MemoryStatus.memorized:
+          memorized++;
+        case MemoryStatus.learning:
+          learning++;
+        case null:
+      }
+    }
+    return (memorized: memorized, learning: learning);
   }
 }

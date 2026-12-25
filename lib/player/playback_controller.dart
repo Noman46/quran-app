@@ -7,6 +7,8 @@ import 'package:just_audio_background/just_audio_background.dart';
 import '../core/config.dart';
 import '../core/providers.dart';
 import '../data/models.dart';
+import '../features/my/my_memorization.dart';
+import 'audio_cache.dart';
 
 typedef LastPosition = ({int surah, int verse});
 
@@ -32,6 +34,8 @@ class PlaybackState {
     this.repeatCount = 1,
     this.recitation = 1,
     this.range,
+    this.memorizing = false,
+    this.stopAtEnd = false,
     this.blockRepeat = 3,
     this.round = 1,
     this.finished,
@@ -50,6 +54,7 @@ class PlaybackState {
   final bool playing;
   final bool buffering;
   final double speed;
+
   /// Whether the translation is read aloud after each verse's Arabic.
   final bool translationOn;
 
@@ -57,7 +62,7 @@ class PlaybackState {
   final bool blockTranslation;
 
   /// Whether the translation is being read aloud now.
-  bool get speaksTranslation => range != null ? blockTranslation : translationOn;
+  bool get speaksTranslation => memorizing ? blockTranslation : translationOn;
 
   /// How many times each verse's Arabic is recited before its translation:
   /// 1 is no repeat, 0 is without end.
@@ -68,8 +73,17 @@ class PlaybackState {
 
   bool get repeating => repeatCount != 1;
 
-  /// The block being memorized, if any: playback loops over it.
+  /// The verses playback keeps to, if any: a block being memorized, or a
+  /// passage being listened to (a special passage, played once).
   final VerseRange? range;
+
+  /// Whether [range] is a block being memorized, with its rounds, rather than
+  /// a passage played once.
+  final bool memorizing;
+
+  /// Whether playback stops when [range] is done, rather than playing on into
+  /// the rest of the surah.
+  final bool stopAtEnd;
 
   /// How many rounds the block is played before moving on: 0 is without end.
   final int blockRepeat;
@@ -102,32 +116,35 @@ class PlaybackState {
     int? recitation,
     VerseRange? range,
     bool clearRange = false,
+    bool? memorizing,
+    bool? stopAtEnd,
     int? blockRepeat,
     int? round,
     FinishedBlock? finished,
     LastPosition? last,
     String? error,
     bool clearError = false,
-  }) =>
-      PlaybackState(
-        surah: surah ?? this.surah,
-        verses: verses ?? this.verses,
-        verseIndex: verseIndex ?? this.verseIndex,
-        inTranslation: inTranslation ?? this.inTranslation,
-        playing: playing ?? this.playing,
-        buffering: buffering ?? this.buffering,
-        speed: speed ?? this.speed,
-        translationOn: translationOn ?? this.translationOn,
-        blockTranslation: blockTranslation ?? this.blockTranslation,
-        repeatCount: repeatCount ?? this.repeatCount,
-        recitation: recitation ?? this.recitation,
-        range: clearRange ? null : range ?? this.range,
-        blockRepeat: blockRepeat ?? this.blockRepeat,
-        round: round ?? this.round,
-        finished: finished ?? this.finished,
-        last: last ?? this.last,
-        error: clearError ? null : error ?? this.error,
-      );
+  }) => PlaybackState(
+    surah: surah ?? this.surah,
+    verses: verses ?? this.verses,
+    verseIndex: verseIndex ?? this.verseIndex,
+    inTranslation: inTranslation ?? this.inTranslation,
+    playing: playing ?? this.playing,
+    buffering: buffering ?? this.buffering,
+    speed: speed ?? this.speed,
+    translationOn: translationOn ?? this.translationOn,
+    blockTranslation: blockTranslation ?? this.blockTranslation,
+    repeatCount: repeatCount ?? this.repeatCount,
+    recitation: recitation ?? this.recitation,
+    range: clearRange ? null : range ?? this.range,
+    memorizing: clearRange ? false : memorizing ?? this.memorizing,
+    stopAtEnd: clearRange ? false : stopAtEnd ?? this.stopAtEnd,
+    blockRepeat: blockRepeat ?? this.blockRepeat,
+    round: round ?? this.round,
+    finished: finished ?? this.finished,
+    last: last ?? this.last,
+    error: clearError ? null : error ?? this.error,
+  );
 }
 
 final playbackProvider = NotifierProvider<PlaybackController, PlaybackState>(PlaybackController.new);
@@ -209,7 +226,12 @@ class PlaybackController extends Notifier<PlaybackState> {
       await jumpTo(verseIndex);
     } else {
       state = state.copyWith(
-          surah: surah, verses: verses, verseIndex: verseIndex, inTranslation: false, clearRange: true);
+        surah: surah,
+        verses: verses,
+        verseIndex: verseIndex,
+        inTranslation: false,
+        clearRange: true,
+      );
       if (!await _load(verseIndex)) return;
     }
     unawaited(_player.play());
@@ -237,25 +259,55 @@ class PlaybackController extends Notifier<PlaybackState> {
 
   /// Memorizes verses [start] to [end] (indexes) of [surah]: each verse's
   /// Arabic is recited [perVerse] times, and the block is played [rounds]
-  /// times (0 for without end), then playback moves on.
-  Future<void> memorize(SurahInfo surah, List<Verse> verses, int start, int end,
-      {required int perVerse, required int rounds, required bool translation}) async {
+  /// times (0 for without end), then playback moves on, or stops if
+  /// [stopAtEnd].
+  Future<void> memorize(
+    SurahInfo surah,
+    List<Verse> verses,
+    int start,
+    int end, {
+    required int perVerse,
+    required int rounds,
+    required bool translation,
+    bool stopAtEnd = false,
+  }) async {
     ref.read(localStoreProvider)
       ..repeatCount = perVerse
       ..blockRepeat = rounds
       ..blockTranslation = translation;
+    ref.read(myMemorizationProvider.notifier).touch(surah.number);
     state = state.copyWith(
       surah: surah,
       verses: verses,
       verseIndex: start,
       inTranslation: false,
       range: (start: start, end: end),
+      memorizing: true,
+      stopAtEnd: stopAtEnd,
       repeatCount: perVerse,
       blockRepeat: rounds,
       blockTranslation: translation,
       round: 1,
     );
     if (await _load(start)) unawaited(_player.play());
+  }
+
+  /// Plays verses [start] to [end] (indexes) of [surah] once, from [from],
+  /// with the usual repeat and translation settings, then stops: a passage
+  /// on its own, such as Ayat al-Kursi.
+  Future<void> playPassage(SurahInfo surah, List<Verse> verses, int start, int end, {int? from}) async {
+    final at = (from ?? start).clamp(start, end);
+    state = state.copyWith(
+      surah: surah,
+      verses: verses,
+      verseIndex: at,
+      inTranslation: false,
+      range: (start: start, end: end),
+      memorizing: false,
+      stopAtEnd: true,
+      round: 1,
+    );
+    if (await _load(at)) unawaited(_player.play());
   }
 
   /// Stops looping the block and returns to the whole surah, in place.
@@ -307,7 +359,7 @@ class PlaybackController extends Notifier<PlaybackState> {
   Future<void> toggleTranslation() async {
     final on = !state.speaksTranslation;
     final store = ref.read(localStoreProvider);
-    if (state.range != null) {
+    if (state.memorizing) {
       store.blockTranslation = on;
       state = state.copyWith(blockTranslation: on, inTranslation: false);
     } else {
@@ -351,7 +403,7 @@ class PlaybackController extends Notifier<PlaybackState> {
     return range != null && _tracks.isNotEmpty && _tracks.first.verse == range.start && _tracks.last.verse == range.end;
   }
 
-  bool get _roundsLeft => state.blockRepeat == 0 || state.round < state.blockRepeat;
+  bool get _roundsLeft => state.memorizing && (state.blockRepeat == 0 || state.round < state.blockRepeat);
 
   /// Loops the current track when it is Arabic repeated without end, else
   /// loops the whole block while it has rounds left.
@@ -399,10 +451,12 @@ class PlaybackController extends Notifier<PlaybackState> {
     final tracks = _window(verseIndex, lastReachable);
     final reciter = ref.read(reciterProvider).name;
     final translator = '${Config.translationLanguage} · ${Config.translationVoiceName}';
+    final cache = ref.read(audioCacheProvider);
     final sources = [
       for (final t in tracks)
-        AudioSource.uri(
-          Uri.parse(t.translation ? state.verses[t.verse].translationAudio : state.verses[t.verse].arabicAudio),
+        CachedAudioSource(
+          t.translation ? state.verses[t.verse].translationAudio : state.verses[t.verse].arabicAudio,
+          cache,
           tag: _tag(surah, state.verses[t.verse], t, t.translation ? translator : reciter),
         ),
     ];
@@ -426,12 +480,12 @@ class PlaybackController extends Notifier<PlaybackState> {
   }
 
   MediaItem _tag(SurahInfo surah, Verse v, _Track t, String by) => MediaItem(
-        // Unique per track: the same verse may be in the playlist many times.
-        id: '${surah.number}:${v.number}:${t.translation ? 'tr' : 'ar${t.recitation}'}',
-        title: v.isBismillah ? '${surah.englishName} · Bismillah' : '${surah.englishName} ${surah.number}:${v.number}',
-        artist: by,
-        album: surah.englishName,
-      );
+    // Unique per track: the same verse may be in the playlist many times.
+    id: '${surah.number}:${v.number}:${t.translation ? 'tr' : 'ar${t.recitation}'}',
+    title: v.isBismillah ? '${surah.englishName} · Bismillah' : '${surah.englishName} ${surah.number}:${v.number}',
+    artist: by,
+    album: surah.englishName,
+  );
 
   void _onIndex(int? index) {
     // While a playlist is being swapped, indexes may belong to the old one.
@@ -453,13 +507,41 @@ class PlaybackController extends Notifier<PlaybackState> {
     final t = _tracks[index];
     final last = (surah: surah.number, verse: state.verses[t.verse].number);
     if (last != state.last) ref.read(localStoreProvider).saveLast(last.surah, last.verse);
-    state = state.copyWith(
-      verseIndex: t.verse,
-      inTranslation: t.translation,
-      recitation: t.recitation,
-      last: last,
-    );
+    state = state.copyWith(verseIndex: t.verse, inTranslation: t.translation, recitation: t.recitation, last: last);
     unawaited(_applyLoopMode());
+    _prefetchAhead();
+  }
+
+  /// Downloads the audio of the verse playing and the next few, in the order
+  /// they will play, so they play from the device without waiting on the
+  /// network.
+  void _prefetchAhead() {
+    final i = _index;
+    if (i == null || _tracks.isEmpty) return;
+    final verses = <int>[];
+    void add(int v) {
+      if (verses.length <= Config.prefetchVerses && !verses.contains(v)) verses.add(v);
+    }
+
+    // The playlist from here on, wrapping round when a block loops; then
+    // the verses after it.
+    for (final t in _tracks.skip(i)) {
+      add(t.verse);
+    }
+    if (_wholeBlock && _roundsLeft) {
+      for (final t in _tracks.take(i)) {
+        add(t.verse);
+      }
+    }
+    for (var v = _tracks.last.verse + 1; v <= lastReachable && verses.length <= Config.prefetchVerses; v++) {
+      add(v);
+    }
+    ref.read(audioCacheProvider).prefetch([
+      for (final v in verses) ...[
+        state.verses[v].arabicAudio,
+        if (state.speaksTranslation) state.verses[v].translationAudio,
+      ],
+    ]);
   }
 
   void _onPlayerState(PlayerState ps) {
@@ -490,16 +572,25 @@ class PlaybackController extends Notifier<PlaybackState> {
         if (await _load(range.start)) unawaited(_player.play());
         return;
       }
-      // Every round played: on to the verse after the block.
+      // Every round played (or the passage played once): stop, or on to the
+      // verse after the block.
+      final stop = state.stopAtEnd;
       state = state.copyWith(
         clearRange: true,
-        finished: (
-          surah: state.surah!.number,
-          firstVerse: state.verses[range.start].number,
-          lastVerse: state.verses[range.end].number,
-          at: DateTime.now(),
-        ),
+        finished: state.memorizing
+            ? (
+                surah: state.surah!.number,
+                firstVerse: state.verses[range.start].number,
+                lastVerse: state.verses[range.end].number,
+                at: DateTime.now(),
+              )
+            : null,
       );
+      if (stop) {
+        await _player.pause();
+        await _load(range.start);
+        return;
+      }
       if (after < state.verses.length) {
         if (await _load(after)) unawaited(_player.play());
         return;

@@ -86,7 +86,10 @@ ThemeData buildTheme(Brightness b) {
       color: scheme.surface,
       elevation: 0,
       margin: EdgeInsets.zero,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14), side: BorderSide(color: scheme.outline)),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(14),
+        side: BorderSide(color: scheme.outline),
+      ),
     ),
   );
 }

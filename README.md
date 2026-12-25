@@ -26,6 +26,30 @@ is Saheeh International in English, read by Ibrahim Walk.
   word with an automatic check. The checker (`tajweed_server/`) runs online
   on Render's free plan at https://tajweed-checker.onrender.com — see its
   README.
+- Special verses (card on the home screen): the ayat and surahs that
+  authentic hadith single out — Ayat al-Kursi, the end of al-Baqarah, the
+  first ten of al-Kahf, al-Mulk, al-Ikhlas and more, and four Quranic
+  supplications. Each shows its hadith (translation, Arabic, narrator, grade,
+  sunnah.com link) and opens just its verses to listen to and memorize; a
+  passage plays on its own and stops. Disputed reports appear only with their
+  status. The data (`assets/special/passages.json`) is generated from the
+  report in `local-plan/` by `python3 tool/special_passages.py`.
+- Pre-loading: while a verse plays, it and the next 5 (Arabic and English)
+  download ahead, so playback does not wait on a weak connection. Played
+  verses stay on the device for replaying, up to 1 GB, oldest removed first
+  (`lib/player/audio_cache.dart`, see `local-plan/offline-audio.md`).
+- Search (🔍 on the home screen and in the reader), as you type: surah
+  names in any spelling or with small typos (rehman, baqra, kahaf), numbers
+  and meanings; verse references (2:255, 55 10-11, kahf 1-10); special and
+  saved verses; and words of the translation (partial words, any order) or
+  the Arabic (without vowel marks). Matches are highlighted; in the reader
+  it can search just that surah. The text for searching verses (about 3 MB)
+  is downloaded on first use and kept, so search then works offline.
+- My memorization (card on the home screen): **Memorizing now** lists the
+  surahs you are working on, most recent first, and opens each at the first
+  verse not yet memorized; **My verses** keeps the verses you save with the
+  bookmark under any verse (range, name, note), each opening just those
+  verses; **Done** holds fully memorized surahs.
 - Progress: mark each verse "learning" or "memorized" (button under the
   verse, or the ⋮ menu for the whole surah); the surah list shows
   "Memorized 18 / 30".

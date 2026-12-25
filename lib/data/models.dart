@@ -14,12 +14,12 @@ class SurahInfo {
   final int ayahCount;
 
   factory SurahInfo.fromJson(Map<String, dynamic> j) => SurahInfo(
-        number: j['number'] as int,
-        arabicName: j['name'] as String,
-        englishName: j['englishName'] as String,
-        meaning: j['englishNameTranslation'] as String,
-        ayahCount: j['numberOfAyahs'] as int,
-      );
+    number: j['number'] as int,
+    arabicName: j['name'] as String,
+    englishName: j['englishName'] as String,
+    meaning: j['englishNameTranslation'] as String,
+    ayahCount: j['numberOfAyahs'] as int,
+  );
 }
 
 /// One playable unit: a verse's Arabic and translation, each with its audio.

@@ -11,6 +11,15 @@ abstract final class Config {
   static const translationText = 'en.sahih';
   static const translationVoice = 'en.walk';
 
+  /// Most verse audio kept on the device (1 GB).
+  static const audioCacheLimit = 1024 * 1024 * 1024;
+
+  /// How many verses after the one playing are downloaded ahead.
+  static const prefetchVerses = 5;
+
+  /// The Arabic without vowel marks, for search only.
+  static const searchArabicText = 'quran-simple-clean';
+
   /// The verse-by-verse Arabic recitations the app offers. The first is the
   /// default.
   static const reciters = <Reciter>[

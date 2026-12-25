@@ -1,0 +1,1214 @@
+{
+ "source": "Special ayat and surahs of the Quran in authentic hadith (report, 24 December 2026)",
+ "passages": [
+  {
+   "id": "entry-1",
+   "number": 1,
+   "group": "ayat",
+   "title": "Ayat al-Kursi",
+   "subtitle": "al-Baqarah 2:255",
+   "singledOutFor": "Merit; protection; before sleep",
+   "short": "Ayat al-Kursi is one ayah of Surat al-Baqarah. In Sahih Muslim the Prophet (peace be upon him) confirmed that it is the greatest ayah in the Book of Allah, and in Sahih al-Bukhari he confirmed that whoever recites it on going to bed is guarded until morning.",
+   "segments": [
+    {
+     "surah": 2,
+     "from": 255,
+     "to": 255
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih Muslim 810",
+     "url": "https://sunnah.com/muslim:810",
+     "narrator": "Narrator: Ubayy ibn Ka'b. Book 6 (Prayer of Travellers), chapter on the merit of Surat al-Kahf and Ayat al-Kursi; in-book reference Book 6, Hadith 313.",
+     "arabic": "عَنْ أُبَىِّ بْنِ كَعْبٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ يَا أَبَا الْمُنْذِرِ أَتَدْرِي أَىُّ آيَةٍ مِنْ كِتَابِ اللَّهِ مَعَكَ أَعْظَمُ ‏\"‏ ‏.‏ قَالَ قُلْتُ اللَّهُ وَرَسُولُهُ أَعْلَمُ ‏.‏ قَالَ ‏\"‏ يَا أَبَا الْمُنْذِرِ أَتَدْرِي أَىُّ آيَةٍ مِنْ كِتَابِ اللَّهِ مَعَكَ أَعْظَمُ ‏\"‏ ‏.‏ قَالَ قُلْتُ اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ الْحَىُّ الْقَيُّومُ ‏.‏ قَالَ فَضَرَبَ فِي صَدْرِي وَقَالَ ‏\"‏ وَاللَّهِ لِيَهْنِكَ الْعِلْمُ أَبَا الْمُنْذِرِ ‏\"",
+     "translation": "The Messenger of Allah (peace be upon him) said: “Abu al-Mundhir, do you know which ayah of the Book of Allah that you have with you is the greatest?” I said: Allah and His Messenger know best. He said: “Abu al-Mundhir, do you know which ayah of the Book of Allah that you have with you is the greatest?” I said: “Allah, there is no god but He, the Ever-Living, the Sustainer of all.” He struck me on the chest and said: “By Allah, may knowledge be a joy to you, Abu al-Mundhir.”",
+     "grade": "In Sahih Muslim.",
+     "notes": []
+    },
+    {
+     "ref": "Sahih al-Bukhari 5010",
+     "url": "https://sunnah.com/bukhari:5010",
+     "narrator": "Narrator: Abu Hurayrah. Book 66 (Virtues of the Quran), chapter on the merit of Surat al-Baqarah; in-book reference Book 66, Hadith 32.",
+     "arabic": "عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ وَكَّلَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم بِحِفْظِ زَكَاةِ رَمَضَانَ فَأَتَانِي آتٍ فَجَعَلَ يَحْثُو مِنَ الطَّعَامِ فَأَخَذْتُهُ فَقُلْتُ لأَرْفَعَنَّكَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَصَّ الْحَدِيثَ فَقَالَ إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ لَنْ يَزَالَ مَعَكَ مِنَ اللَّهِ حَافِظٌ وَلاَ يَقْرَبُكَ شَيْطَانٌ حَتَّى تُصْبِحَ‏.‏ وَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ صَدَقَكَ وَهْوَ كَذُوبٌ ذَاكَ شَيْطَانٌ ‏\"",
+     "translation": "The Messenger of Allah (peace be upon him) put me in charge of guarding the zakat of Ramadan. Someone came to me and began scooping up the food, so I caught him and said: I will take you to the Messenger of Allah (peace be upon him). (He then told the whole story.) He said: “When you go to your bed, recite Ayat al-Kursi. A guardian from Allah will stay with you, and no devil will come near you until morning.” The Prophet (peace be upon him) said: “He told you the truth, though he is a great liar. That was a devil.”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": [
+      "Al-Bukhari gives the report here in a shortened form that opens with the words “And 'Uthman ibn al-Haytham said”. The hadith dataset has the longer telling under Bukhari 2311 and 3275; those two numbers were not opened on sunnah.com for this collection."
+     ]
+    }
+   ],
+   "keepExact": [
+    "The hadith in Muslim states the rank of the ayah. It does not attach a reward to a number of recitations.",
+    "In the hadith of Abu Hurayrah the words about protection were spoken by the thief, and the Prophet (peace be upon him) confirmed them: “He told you the truth.”",
+    "The reward for reciting it after every obligatory prayer is a separate report outside the six books. It is under “Other reports” below.",
+    "The wording “the master of the ayat of the Quran” (Tirmidhi 2878) and the report joining it with the opening of Surat Ghafir (Tirmidhi 2879) are in the “do not use” list."
+   ],
+   "otherReports": [
+    {
+     "code": "B1",
+     "title": "Ayat al-Kursi after every obligatory prayer",
+     "refs": [
+      {
+       "label": "Bulugh al-Maram of Ibn Hajar, Book of Prayer, on sunnah.com (Arabic numbering 326; sunnah.com reference Book 2, Hadith 220)",
+       "url": "https://sunnah.com/bulugh/2/220"
+      },
+      {
+       "label": "sunnah.com, “Special Virtues of the Qur'an's Chapters and Verses”, no. 13",
+       "url": "https://sunnah.com/virtues:13"
+      },
+      {
+       "label": "Fatwa signed by Sulayman ibn Nasir al-'Alwan, islamland.com no. 7384",
+       "url": "https://www.islamland.com/ara/fatawas/7384"
+      }
+     ],
+     "summary": "Whoever recites Ayat al-Kursi after every obligatory prayer, nothing stands between him and entering Paradise except death.",
+     "gradings": [
+      "Ibn Hajar in Bulugh al-Maram: al-Nasa'i reported it and Ibn Hibban graded it sahih.",
+      "The fatwa of al-'Alwan names Ibn Hibban, al-Mundhiri, Ibn 'Abd al-Hadi and Ibn Kathir as grading it sahih.",
+      "The same fatwa reports that Ibn al-Jawzi listed it among fabricated reports, and calls that excessive.",
+      "The fatwa's own view is in between: the chain is good (jayyid), it comes through Muhammad ibn Himyar alone, and the fatwa stops short of calling the hadith sahih: it says the report can be called defective (ma'lul), yet reports of this kind may be accepted, in part because other reports support it."
+     ],
+     "status": "Accepted by most of the scholars named, with one early objection. The books that record it were not opened, so the wording and number are NOT VERIFIED at the source. Use it only after a scholar confirms it.",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "id": "entry-2",
+   "number": 2,
+   "group": "ayat",
+   "title": "The last two ayat of Surat al-Baqarah",
+   "subtitle": "al-Baqarah 2:285-286",
+   "singledOutFor": "Merit; protection; at night",
+   "short": "The two closing ayat of Surat al-Baqarah are singled out in more authentic reports than any other passage in this collection: for sufficing whoever recites them at night, as a gift given to no prophet before, and for the answer Allah gave to the supplications in them.",
+   "segments": [
+    {
+     "surah": 2,
+     "from": 285,
+     "to": 286
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih al-Bukhari 5009",
+     "url": "https://sunnah.com/bukhari:5009",
+     "narrator": "Narrator: Abu Mas'ud. Book 66 (Virtues of the Quran), chapter on the merit of Surat al-Baqarah; in-book reference Book 66, Hadith 31.",
+     "arabic": "عَنْ أَبِي مَسْعُودٍ ـ رضى الله عنه ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ مَنْ قَرَأَ بِالآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ‏\"",
+     "translation": "The Prophet (peace be upon him) said: “Whoever recites the two ayat at the end of Surat al-Baqarah in a night, they will suffice him.”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": [
+      "Muslim's version of the same hadith (no. 808 in the hadith dataset; not opened on sunnah.com for this collection) names him Abu Mas'ud al-Ansari. He is a different Companion from 'Abdullah ibn Mas'ud."
+     ]
+    },
+    {
+     "ref": "Sahih Muslim 806",
+     "url": "https://sunnah.com/muslim:806",
+     "narrator": "Narrator: Ibn 'Abbas. Book 6 (Prayer of Travellers), chapter on the merit of al-Fatihah and the closing ayat of Surat al-Baqarah; in-book reference Book 6, Hadith 305.",
+     "arabic": "عَنِ ابْنِ عَبَّاسٍ، قَالَ بَيْنَمَا جِبْرِيلُ قَاعِدٌ عِنْدَ النَّبِيِّ صلى الله عليه وسلم سَمِعَ نَقِيضًا مِنْ فَوْقِهِ فَرَفَعَ رَأْسَهُ فَقَالَ هَذَا بَابٌ مِنَ السَّمَاءِ فُتِحَ الْيَوْمَ لَمْ يُفْتَحْ قَطُّ إِلاَّ الْيَوْمَ فَنَزَلَ مِنْهُ مَلَكٌ فَقَالَ هَذَا مَلَكٌ نَزَلَ إِلَى الأَرْضِ لَمْ يَنْزِلْ قَطُّ إِلاَّ الْيَوْمَ فَسَلَّمَ وَقَالَ أَبْشِرْ بِنُورَيْنِ أُوتِيتَهُمَا لَمْ يُؤْتَهُمَا نَبِيٌّ قَبْلَكَ فَاتِحَةُ الْكِتَابِ وَخَوَاتِيمُ سُورَةِ الْبَقَرَةِ لَنْ تَقْرَأَ بِحَرْفٍ مِنْهُمَا إِلاَّ أُعْطِيتَهُ",
+     "translation": "While Jibril was sitting with the Prophet (peace be upon him), he heard a creaking sound from above him. He raised his head and said: “This is a gate of heaven that has been opened today; it was never opened before today.” An angel came down from it, and he said: “This is an angel who has come down to the earth; he never came down before today.” The angel gave the greeting of peace and said: “Rejoice in two lights that you have been given, which no prophet before you was given: the Opening of the Book and the closing ayat of Surat al-Baqarah. You will not recite a letter of them without being given it.”",
+     "grade": "In Sahih Muslim.",
+     "notes": []
+    },
+    {
+     "ref": "Sahih Muslim 173",
+     "url": "https://sunnah.com/muslim:173",
+     "narrator": "Narrator: 'Abdullah ibn Mas'ud. Book 1 (Faith), chapter on the Lote Tree of the Utmost Boundary; in-book reference Book 1, Hadith 336. The closing sentence of the report on the Night Journey.",
+     "arabic": "فَأُعْطِيَ رَسُولُ اللَّهِ صلى الله عليه وسلم ثَلاَثًا أُعْطِيَ الصَّلَوَاتِ الْخَمْسَ وَأُعْطِيَ خَوَاتِيمَ سُورَةِ الْبَقَرَةِ وَغُفِرَ لِمَنْ لَمْ يُشْرِكْ بِاللَّهِ مِنْ أُمَّتِهِ شَيْئًا الْمُقْحِمَاتُ",
+     "translation": "The Messenger of Allah (peace be upon him) was then given three things: he was given the five prayers, he was given the closing ayat of Surat al-Baqarah, and those of his community who associate nothing with Allah were forgiven the grave sins.",
+     "grade": "In Sahih Muslim.",
+     "notes": [
+      "The Arabic chain says only “'Abdullah”. The Arabic chain on the sunnah.com page identifies him as 'Abdullah ibn Mas'ud, while the English on the same page reads “Abdullah (b. Umar)”. This report follows the Arabic."
+     ]
+    },
+    {
+     "ref": "Sahih Muslim 126",
+     "url": "https://sunnah.com/muslim:126",
+     "narrator": "Narrator: Ibn 'Abbas. Book 1 (Faith), chapter explaining that Allah does not burden a soul beyond what it can bear; in-book reference Book 1, Hadith 237.",
+     "arabic": "عَنِ ابْنِ عَبَّاسٍ، قَالَ لَمَّا نَزَلَتْ هَذِهِ الآيَةُ ‏{‏ وَإِنْ تُبْدُوا مَا فِي أَنْفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُمْ بِهِ اللَّهُ‏}‏ قَالَ دَخَلَ قُلُوبَهُمْ مِنْهَا شَىْءٌ لَمْ يَدْخُلْ قُلُوبَهُمْ مِنْ شَىْءٍ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ قُولُوا سَمِعْنَا وَأَطَعْنَا وَسَلَّمْنَا ‏\"‏ ‏.‏ قَالَ فَأَلْقَى اللَّهُ الإِيمَانَ فِي قُلُوبِهِمْ فَأَنْزَلَ اللَّهُ تَعَالَى ‏{‏ لاَ يُكَلِّفُ اللَّهُ نَفْسًا إِلاَّ وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ رَبَّنَا لاَ تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا‏}‏ قَالَ قَدْ فَعَلْتُ ‏{‏ رَبَّنَا وَلاَ تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا‏}‏ - قَالَ قَدْ فَعَلْتُ ‏{‏ وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلاَنَا‏}‏ قَالَ قَدْ فَعَلْتُ",
+     "translation": "When this ayah came down, “Whether you show what is in yourselves or hide it, Allah will call you to account for it”, something entered their hearts that had never entered them before. The Prophet (peace be upon him) said: “Say: We hear, we obey and we submit.” Allah then put faith into their hearts, and Allah the Exalted sent down: “Allah does not burden a soul beyond what it can bear. It has what it has earned, and it bears what it has earned. Our Lord, do not take us to task if we forget or make a mistake.” He said: “I have done so.” “Our Lord, do not lay on us a burden like the one You laid on those before us.” He said: “I have done so.” “Forgive us and have mercy on us; You are our Protector.” He said: “I have done so.”",
+     "grade": "In Sahih Muslim.",
+     "notes": []
+    },
+    {
+     "ref": "Jami' al-Tirmidhi 2882",
+     "url": "https://sunnah.com/tirmidhi:2882",
+     "narrator": "Narrator: al-Nu'man ibn Bashir. Book 45 (Virtues of the Quran), chapter on the end of Surat al-Baqarah; in-book reference Book 45, Hadith 8.",
+     "arabic": "عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِنَّ اللَّهَ كَتَبَ كِتَابًا قَبْلَ أَنْ يَخْلُقَ السَّمَاوَاتِ وَالأَرْضَ بِأَلْفَىْ عَامٍ أَنْزَلَ مِنْهُ آيَتَيْنِ خَتَمَ بِهِمَا سُورَةَ الْبَقَرَةِ وَلاَ يُقْرَآنِ فِي دَارٍ ثَلاَثَ لَيَالٍ فَيَقْرَبُهَا شَيْطَانٌ ‏\"",
+     "translation": "The Prophet (peace be upon him) said: “Allah wrote a book two thousand years before He created the heavens and the earth. He sent down from it two ayat with which He closed Surat al-Baqarah. If they are recited in a house for three nights, no devil comes near it.”",
+     "grade": "On sunnah.com: Hasan (Darussalam). Al-Tirmidhi: hasan gharib. Gradings listed in the hadith dataset: Ahmad Shakir: Sahih; al-Albani: Sahih; Zubair Ali Za'i: Isnad Hasan.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "“They will suffice him” is all the hadith says. It does not say against what. That question is listed for a scholar.",
+    "Muslim 806 pairs these ayat with al-Fatihah as “two lights”.",
+    "Muslim 126 shows the setting: the Companions were afraid after 2:284 came down, they were told to say “We hear and we obey”, and 2:286 followed, with each request in it answered."
+   ],
+   "otherReports": []
+  },
+  {
+   "id": "entry-3",
+   "number": 3,
+   "group": "ayat",
+   "title": "The first ten ayat of Surat al-Kahf",
+   "subtitle": "al-Kahf 18:1-10",
+   "singledOutFor": "Protection",
+   "short": "The opening of Surat al-Kahf is tied in Sahih Muslim to protection from the Dajjal, in two separate hadith.",
+   "segments": [
+    {
+     "surah": 18,
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih Muslim 809a",
+     "url": "https://sunnah.com/muslim:809a",
+     "narrator": "Narrator: Abu al-Darda'. Book 6 (Prayer of Travellers), chapter on the merit of Surat al-Kahf and Ayat al-Kursi; in-book reference Book 6, Hadith 311.",
+     "arabic": "عَنْ أَبِي الدَّرْدَاءِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ حَفِظَ عَشْرَ آيَاتٍ مِنْ أَوَّلِ سُورَةِ الْكَهْفِ عُصِمَ مِنَ الدَّجَّالِ ‏\"",
+     "translation": "The Prophet (peace be upon him) said: “Whoever memorizes ten ayat from the beginning of Surat al-Kahf will be protected from the Dajjal.”",
+     "grade": "In Sahih Muslim.",
+     "notes": []
+    },
+    {
+     "ref": "Sahih Muslim 809b",
+     "url": "https://sunnah.com/muslim:809b",
+     "narrator": "Narrator: The same chain through Qatadah. Same chapter; in-book reference Book 6, Hadith 312. Muslim records how two narrators worded it.",
+     "arabic": "قَالَ شُعْبَةُ مِنْ آخِرِ الْكَهْفِ ‏.‏ وَقَالَ هَمَّامٌ مِنْ أَوَّلِ الْكَهْفِ كَمَا قَالَ هِشَامٌ",
+     "translation": "Shu'bah said: “from the end of al-Kahf”. Hammam said: “from the beginning of al-Kahf”, as Hisham said.",
+     "grade": "In Sahih Muslim.",
+     "notes": []
+    },
+    {
+     "ref": "Sahih Muslim 2937a",
+     "url": "https://sunnah.com/muslim:2937a",
+     "narrator": "Narrator: al-Nawwas ibn Sam'an. Book 54 (Tribulations and Signs of the Hour), chapter on the Dajjal; in-book reference Book 54, Hadith 134. One sentence from a long hadith.",
+     "arabic": "فَمَنْ أَدْرَكَهُ مِنْكُمْ فَلْيَقْرَأْ عَلَيْهِ فَوَاتِحَ سُورَةِ الْكَهْفِ",
+     "translation": "“Whoever among you lives to see him should recite over him the opening ayat of Surat al-Kahf.”",
+     "grade": "In Sahih Muslim.",
+     "notes": []
+    },
+    {
+     "ref": "Sunan Abi Dawud 4321",
+     "url": "https://sunnah.com/abudawud:4321",
+     "narrator": "Narrator: al-Nawwas ibn Sam'an. Book 39 (Battles), chapter on the coming of the Dajjal; in-book reference Book 39, Hadith 31. The same sentence with an added reason.",
+     "arabic": "فَمَنْ أَدْرَكَهُ مِنْكُمْ فَلْيَقْرَأْ عَلَيْهِ فَوَاتِحَ سُورَةِ الْكَهْفِ فَإِنَّهَا جِوَارُكُمْ مِنْ فِتْنَتِهِ",
+     "translation": "“Whoever among you lives to see him should recite over him the opening ayat of Surat al-Kahf, for they are your protection from his trial.”",
+     "grade": "On sunnah.com: Sahih (al-Albani). Gradings listed in the hadith dataset: al-Albani: Sahih; Muhammad Muhyi al-Din Abd al-Hamid: Sahih; Zubair Ali Za'i: Sahih Muslim (2937).",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "The wording in Muslim 809a is “memorizes” and “ten ayat from the beginning”. Muslim also records Shu'bah's wording, “from the end of al-Kahf”. Both are in the Sahih.",
+    "A version in al-Tirmidhi says “three ayat” and “recites”. Graders differ on it. It is under “Other reports” below.",
+    "Reciting the whole surah on Friday is a separate report outside the six books. It is under “Other reports” below."
+   ],
+   "otherReports": [
+    {
+     "code": "A3",
+     "title": "“Three ayat” from the beginning of al-Kahf",
+     "refs": [
+      {
+       "label": "Jami' al-Tirmidhi 2886",
+       "url": "https://sunnah.com/tirmidhi:2886"
+      }
+     ],
+     "summary": "Whoever recites three ayat from the beginning of al-Kahf is protected from the trial of the Dajjal.",
+     "gradings": [
+      "sunnah.com: Sahih (Darussalam).",
+      "Al-Tirmidhi: hasan sahih.",
+      "Hadith dataset, Tirmidhi 2886: Ahmad Shakir: Shadh; al-Albani: Da'if; Zubair Ali Za'i: Da'if."
+     ],
+     "status": "Graders differ: at least one accepts it and at least one calls it weak.",
+     "notes": [
+      "From Qatadah upward the chain is the one in Muslim 809a, where the wording is “memorizes ten ayat”. Al-Tirmidhi's route runs through Shu'bah, whose wording Muslim records at 809b as “from the end of al-Kahf”. “Shadh” in the dataset is the term for a wording from a reliable narrator that departs from the better-established one. The safe wording for the book is the one in Sahih Muslim."
+     ]
+    },
+    {
+     "code": "B2",
+     "title": "Surat al-Kahf on Friday",
+     "refs": [
+      {
+       "label": "Mishkat al-Masabih 2175 on sunnah.com",
+       "url": "https://sunnah.com/mishkat:2175"
+      },
+      {
+       "label": "sunnah.com, “Special Virtues of the Qur'an's Chapters and Verses”, no. 36",
+       "url": "https://sunnah.com/virtues:36"
+      },
+      {
+       "label": "islamqa.info answer no. 10700",
+       "url": "https://islamqa.info/en/answers/10700"
+      },
+      {
+       "label": "HadithAnswers answer by Muhammad Abasoomar, hosted on islamqa.org, no. 122085",
+       "url": "https://islamqa.org/hanafi/hadithanswers/122085/authenticity-of-reciting-surah-kahf-on-thursday-night-friday/"
+      }
+     ],
+     "summary": "Whoever recites Surat al-Kahf on Friday, light shines for him between the two Fridays. A second wording speaks of the night before Friday and of light reaching to the Ka'bah.",
+     "gradings": [
+      "Mishkat al-Masabih cites al-Bayhaqi's al-Da'awat al-Kabir; the grade shown on the sunnah.com page is Hasan (al-Albani).",
+      "The islamqa.info answer reports Ibn Hajar calling it hasan and the strongest report about Surat al-Kahf, and al-Albani grading it sahih.",
+      "The HadithAnswers page says that al-Darimi records it as the statement of Abu Sa'id himself with an authentic chain, and that al-Nasa'i, al-Hakim and al-Tabarani record it as the words of the Prophet; it adds that al-Hakim graded his version sahih."
+     ],
+     "status": "Accepted by the scholars named. The open point is whether the words are the Prophet's or Abu Sa'id's own, and whether the time is the day or the night. The primary books were not opened, so the wording and numbers are NOT VERIFIED at the source.",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "id": "entry-4",
+   "number": 4,
+   "group": "ayat",
+   "title": "The closing ayat of Surat Al 'Imran",
+   "subtitle": "Al 'Imran 3:190-200",
+   "singledOutFor": "Fixed time: on waking for the night prayer",
+   "short": "Ibn 'Abbas spent a night in the Prophet's house and reported that, on waking at about midnight, he recited the ten closing ayat of Surat Al 'Imran before he made wudu and stood to pray.",
+   "segments": [
+    {
+     "surah": 3,
+     "from": 190,
+     "to": 200
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih al-Bukhari 183",
+     "url": "https://sunnah.com/bukhari:183",
+     "narrator": "Narrator: 'Abdullah ibn 'Abbas. Book 4 (Ablution), chapter on reciting the Quran after minor impurity; in-book reference Book 4, Hadith 49. Ibn 'Abbas was spending the night at the house of his aunt Maymunah, wife of the Prophet.",
+     "arabic": "حَتَّى إِذَا انْتَصَفَ اللَّيْلُ، أَوْ قَبْلَهُ بِقَلِيلٍ أَوْ بَعْدَهُ بِقَلِيلٍ، اسْتَيْقَظَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَجَلَسَ يَمْسَحُ النَّوْمَ عَنْ وَجْهِهِ بِيَدِهِ، ثُمَّ قَرَأَ الْعَشْرَ الآيَاتِ الْخَوَاتِمَ مِنْ سُورَةِ آلِ عِمْرَانَ، ثُمَّ قَامَ إِلَى شَنٍّ مُعَلَّقَةٍ، فَتَوَضَّأَ مِنْهَا فَأَحْسَنَ وُضُوءَهُ، ثُمَّ قَامَ يُصَلِّي",
+     "translation": "… until, at about midnight, a little before it or a little after it, the Messenger of Allah (peace be upon him) woke up and sat wiping the sleep from his face with his hand. Then he recited the ten closing ayat of Surat Al 'Imran. Then he went to a hanging water-skin, made wudu from it and made it well, and then stood to pray.",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "This is a report of what he did. It fixes a time. It does not state a reward.",
+    "The hadith dataset has parallel tellings at Bukhari 4571 and 4572 and Muslim 763; they were not opened on sunnah.com for this collection."
+   ],
+   "otherReports": []
+  },
+  {
+   "id": "entry-5",
+   "number": 5,
+   "group": "ayat",
+   "title": "The single, all-embracing ayah",
+   "subtitle": "al-Zalzalah 99:7-8",
+   "singledOutFor": "Merit",
+   "short": "When the Prophet (peace be upon him) was asked about donkeys, he answered that nothing had been revealed to him about them except one comprehensive ayah: whoever does an atom's weight of good or evil will see it.",
+   "segments": [
+    {
+     "surah": 99,
+     "from": 7,
+     "to": 8
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih al-Bukhari 4963",
+     "url": "https://sunnah.com/bukhari:4963",
+     "narrator": "Narrator: Abu Hurayrah. Book 65 (Tafsir), placed under the ayah 99:8; in-book reference Book 65, Hadith 485.",
+     "arabic": "سُئِلَ النَّبِيُّ صلى الله عليه وسلم عَنِ الْحُمُرِ فَقَالَ ‏\"‏ لَمْ يُنْزَلْ عَلَىَّ فِيهَا شَىْءٌ إِلاَّ هَذِهِ الآيَةُ الْجَامِعَةُ الْفَاذَّةُ ‏{‏فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ \\* وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ‏}‏‏\"",
+     "translation": "The Prophet (peace be upon him) was asked about donkeys. He said: “Nothing has been sent down to me about them except this single, all-embracing ayah: ‘Whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it.’”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "The hadith describes the reach of the ayah's meaning. It does not state a reward for reciting it.",
+    "A report that Surat al-Zalzalah equals half the Quran is under “Other reports” below."
+   ],
+   "otherReports": [
+    {
+     "code": "A4",
+     "title": "Al-Zalzalah as half of the Quran, al-Kafirun as a quarter",
+     "refs": [
+      {
+       "label": "Jami' al-Tirmidhi 2893",
+       "url": "https://sunnah.com/tirmidhi:2893"
+      },
+      {
+       "label": "Jami' al-Tirmidhi 2894",
+       "url": "https://sunnah.com/tirmidhi:2894"
+      },
+      {
+       "label": "Jami' al-Tirmidhi 2895",
+       "url": "https://sunnah.com/tirmidhi:2895"
+      }
+     ],
+     "summary": "In 2893 and 2894: “When the earth is shaken” equals half of the Quran, “Say: He is Allah, the One” a third, and “Say: O disbelievers” a quarter. In 2895 the Prophet asks a man who has nothing to marry with whether he knows al-Ikhlas (a third), al-Nasr (a quarter), al-Kafirun (a quarter) and al-Zalzalah (a quarter), and tells him to marry.",
+     "gradings": [
+      "sunnah.com: Da'if (Darussalam) at all three numbers.",
+      "Al-Tirmidhi: gharib at 2893 (known only through al-Hasan ibn Salm) and at 2894 (known only through Yaman ibn al-Mughirah); hasan at 2895.",
+      "Hadith dataset, Tirmidhi 2893: Ahmad Shakir: Hasan; al-Albani: Da'if; Bashar Awad Ma'ruf: Hasan; Zubair Ali Za'i: Da'if.",
+      "Hadith dataset, Tirmidhi 2894: Ahmad Shakir: Sahih; al-Albani: Sahih; Zubair Ali Za'i: Da'if.",
+      "Hadith dataset, Tirmidhi 2895: Ahmad Shakir: Da'if; al-Albani: Da'if; Zubair Ali Za'i: Da'if."
+     ],
+     "status": "Graders differ: at least one accepts it and at least one calls it weak.",
+     "notes": [
+      "That al-Ikhlas equals a third of the Quran does not depend on these reports. It stands on Bukhari 5013 and Muslim 811a. The standing of al-Kafirun rests on Abu Dawud 5055."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "entry-6",
+   "number": 6,
+   "group": "ayat",
+   "title": "Two ayat said to hold the greatest name of Allah",
+   "subtitle": "al-Baqarah 2:163 and Al 'Imran 3:1-2",
+   "singledOutFor": "Merit",
+   "short": "A hadith in Sunan Abi Dawud, graded hasan, says that the greatest name of Allah is in two ayat: 2:163 and the opening of Surat Al 'Imran.",
+   "segments": [
+    {
+     "surah": 2,
+     "from": 163,
+     "to": 163
+    },
+    {
+     "surah": 3,
+     "from": 1,
+     "to": 2
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sunan Abi Dawud 1496",
+     "url": "https://sunnah.com/abudawud:1496",
+     "narrator": "Narrator: Asma' bint Yazid. Book 8 (detailed rules of Witr), chapter on supplication; in-book reference Book 8, Hadith 81.",
+     "arabic": "عَنْ أَسْمَاءَ بِنْتِ يَزِيدَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏\"‏ اسْمُ اللَّهِ الأَعْظَمُ فِي هَاتَيْنِ الآيَتَيْنِ ‏{‏ وَإِلَهُكُمْ إِلَهٌ وَاحِدٌ لاَ إِلَهَ إِلاَّ هُوَ الرَّحْمَنُ الرَّحِيمُ ‏}‏ وَفَاتِحَةُ سُورَةِ آلِ عِمْرَانَ ‏{‏ الم \\* اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ الْحَىُّ الْقَيُّومُ ‏}",
+     "translation": "The Prophet (peace be upon him) said: “The greatest name of Allah is in these two ayat: ‘Your God is one God; there is no god but He, the Most Merciful, the Giver of mercy’, and the opening of Surat Al 'Imran: ‘Alif Lam Mim. Allah, there is no god but He, the Ever-Living, the Sustainer of all.’”",
+     "grade": "On sunnah.com: Hasan (al-Albani). Gradings listed in the hadith dataset: al-Albani: Hasan; Muhammad Muhyi al-Din Abd al-Hamid: Hasan; Shu'ayb al-Arna'ut: Hasan Sahih; Zubair Ali Za'i: Isnad Hasan.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "The hadith says the name is “in” these two ayat. It does not say which words.",
+    "A related report from Abu Umamah names three surahs: al-Baqarah, Al 'Imran and Ta-Ha. It is listed as no. 39 in sunnah.com's collection “Special Virtues of the Qur'an's Chapters and Verses”, which cites Sunan Ibn Majah 3856. In the hadith dataset that number gives it first as a saying of al-Qasim, a Successor, and then with a chain from al-Qasim from Abu Umamah from the Prophet; the dataset lists it as hasan. The Ibn Majah page on sunnah.com was not opened for this collection.",
+    "Other hadith point to other wordings for the greatest name. How they fit together is a question for a scholar."
+   ],
+   "otherReports": []
+  },
+  {
+   "id": "dua-our-lord-give-us-good-in-this-world-and-",
+   "group": "duas",
+   "title": "Our Lord, give us good in this world and good in the Hereafter",
+   "subtitle": "",
+   "singledOutFor": "Said as a supplication",
+   "short": "",
+   "segments": [
+    {
+     "surah": 2,
+     "from": 201,
+     "to": 201
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih al-Bukhari 6389",
+     "url": "https://sunnah.com/bukhari:6389",
+     "narrator": "Narrator: Anas ibn Malik. Book 80 (Supplications), chapter on this supplication; in-book reference Book 80, Hadith 84.",
+     "arabic": "عَنْ أَنَسٍ، قَالَ كَانَ أَكْثَرُ دُعَاءِ النَّبِيِّ صلى الله عليه وسلم ‏ \"‏ اللَّهُمَّ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ ‏\"",
+     "translation": "The supplication the Prophet (peace be upon him) made most often was: “O Allah, our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    }
+   ],
+   "keepExact": [],
+   "otherReports": []
+  },
+  {
+   "id": "dua-the-supplication-of-yunus-dhun-nun",
+   "group": "duas",
+   "title": "The supplication of Yunus (Dhun-Nun)",
+   "subtitle": "",
+   "singledOutFor": "Said as a supplication",
+   "short": "",
+   "segments": [
+    {
+     "surah": 21,
+     "from": 87,
+     "to": 87
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Jami' al-Tirmidhi 3505",
+     "url": "https://sunnah.com/tirmidhi:3505",
+     "narrator": "Narrator: Sa'd ibn Abi Waqqas. Book 48 (Supplications), chapter on the supplication of Dhun-Nun; in-book reference Book 48, Hadith 136.",
+     "arabic": "\"‏ دَعْوَةُ ذِي النُّونِ إِذْ دَعَا وَهُوَ فِي بَطْنِ الْحُوتِ لاَ إِلَهَ إِلاَّ أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ ‏.‏ فَإِنَّهُ لَمْ يَدْعُ بِهَا رَجُلٌ مُسْلِمٌ فِي شَيْءٍ قَطُّ إِلاَّ اسْتَجَابَ اللَّهُ لَهُ ‏\"",
+     "translation": "“The supplication of Dhun-Nun, when he called while in the belly of the fish: ‘There is no god but You; glory be to You; I was among the wrongdoers.’ No Muslim man ever supplicates with it for anything without Allah answering him.”",
+     "grade": "On sunnah.com: Sahih (Darussalam). Gradings listed in the hadith dataset: Ahmad Shakir: Sahih; al-Albani: Sahih; Zubair Ali Za'i: Isnad Sahih.",
+     "notes": []
+    }
+   ],
+   "keepExact": [],
+   "otherReports": []
+  },
+  {
+   "id": "dua-we-belong-to-allah-and-to-him-we-return",
+   "group": "duas",
+   "title": "We belong to Allah and to Him we return",
+   "subtitle": "",
+   "singledOutFor": "Said as a supplication",
+   "short": "",
+   "segments": [
+    {
+     "surah": 2,
+     "from": 156,
+     "to": 156
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih Muslim 918a",
+     "url": "https://sunnah.com/muslim:918a",
+     "narrator": "Narrator: Umm Salamah. Book 11 (Funerals), chapter on what is said at a calamity; in-book reference Book 11, Hadith 4.",
+     "arabic": "عَنْ أُمِّ سَلَمَةَ، أَنَّهَا قَالَتْ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏\"‏ مَا مِنْ مُسْلِمٍ تُصِيبُهُ مُصِيبَةٌ فَيَقُولُ مَا أَمَرَهُ اللَّهُ إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا ‏.‏ إِلاَّ أَخْلَفَ اللَّهُ لَهُ خَيْرًا مِنْهَا ‏\"",
+     "translation": "I heard the Messenger of Allah (peace be upon him) say: “No Muslim is struck by a calamity and says what Allah has commanded, ‘We belong to Allah and to Him we return; O Allah, reward me in my calamity and give me something better in its place’, without Allah giving him something better in its place.”",
+     "grade": "In Sahih Muslim.",
+     "notes": []
+    }
+   ],
+   "keepExact": [],
+   "otherReports": []
+  },
+  {
+   "id": "dua-allah-is-enough-for-us-and-he-is-the-bes",
+   "group": "duas",
+   "title": "Allah is enough for us, and He is the best to rely on",
+   "subtitle": "",
+   "singledOutFor": "Said as a supplication",
+   "short": "",
+   "segments": [
+    {
+     "surah": 3,
+     "from": 173,
+     "to": 173
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih al-Bukhari 4563",
+     "url": "https://sunnah.com/bukhari:4563",
+     "narrator": "Narrator: Ibn 'Abbas, as his own report. Book 65 (Tafsir), placed under the ayah 3:173; in-book reference Book 65, Hadith 85.",
+     "arabic": "عَنِ ابْنِ عَبَّاسٍ، ‏{‏حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ‏}‏ قَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلاَمُ حِينَ أُلْقِيَ فِي النَّارِ، وَقَالَهَا مُحَمَّدٌ صلى الله عليه وسلم حِينَ قَالُوا ‏{‏إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ فَاخْشَوْهُمْ فَزَادَهُمْ إِيمَانًا وَقَالُوا حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ‏}",
+     "translation": "“Allah is enough for us, and He is the best to rely on.” Ibrahim (peace be upon him) said it when he was thrown into the fire, and Muhammad (peace be upon him) said it when they said: “The people have gathered against you, so fear them”, and it increased them in faith, and they said: “Allah is enough for us, and He is the best to rely on.”",
+     "grade": "In Sahih al-Bukhari. This is a statement of Ibn 'Abbas about who said the words; it is not a quotation of a command from the Prophet.",
+     "notes": []
+    }
+   ],
+   "keepExact": [],
+   "otherReports": []
+  },
+  {
+   "id": "entry-7",
+   "number": 7,
+   "group": "surahs",
+   "title": "Surat al-Fatihah",
+   "subtitle": "al-Fatihah 1:1-7",
+   "singledOutFor": "Merit; ruqyah; the prayer",
+   "short": "Al-Fatihah is singled out by more names and more authentic reports than any other surah: the Opening of the Book, the Mother of the Quran, the seven oft-repeated ayat, the greatest surah.",
+   "segments": [
+    {
+     "surah": 1,
+     "from": 1,
+     "to": 7
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih al-Bukhari 4474",
+     "url": "https://sunnah.com/bukhari:4474",
+     "narrator": "Narrator: Abu Sa'id ibn al-Mu'alla. Book 65 (Tafsir), chapter on the Opening of the Book; in-book reference Book 65, Hadith 1.",
+     "arabic": "عَنْ أَبِي سَعِيدِ بْنِ الْمُعَلَّى، قَالَ كُنْتُ أُصَلِّي فِي الْمَسْجِدِ فَدَعَانِي رَسُولُ اللَّهِ صلى الله عليه وسلم فَلَمْ أُجِبْهُ، فَقُلْتُ يَا رَسُولَ اللَّهِ إِنِّي كُنْتُ أُصَلِّي‏.‏ فَقَالَ ‏\"‏ أَلَمْ يَقُلِ اللَّهُ ‏{‏اسْتَجِيبُوا لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمْ‏}‏ ثُمَّ قَالَ لِي لأُعَلِّمَنَّكَ سُورَةً هِيَ أَعْظَمُ السُّوَرِ فِي الْقُرْآنِ قَبْلَ أَنْ تَخْرُجَ مِنَ الْمَسْجِدِ ‏\"‏‏.‏ ثُمَّ أَخَذَ بِيَدِي، فَلَمَّا أَرَادَ أَنْ يَخْرُجَ قُلْتُ لَهُ أَلَمْ تَقُلْ ‏\"‏ لأُعَلِّمَنَّكَ سُورَةً هِيَ أَعْظَمُ سُورَةٍ فِي الْقُرْآنِ ‏\"‏‏.‏ قَالَ ‏\"‏ ‏{‏الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ‏}‏ هِيَ السَّبْعُ الْمَثَانِي وَالْقُرْآنُ الْعَظِيمُ الَّذِي أُوتِيتُهُ ‏\"",
+     "translation": "I was praying in the mosque when the Messenger of Allah (peace be upon him) called me, and I did not answer him. I said: Messenger of Allah, I was praying. He said: “Did Allah not say: ‘Respond to Allah and to the Messenger when he calls you’?” Then he said to me: “I will teach you a surah that is the greatest surah in the Quran before you leave the mosque.” He took my hand, and when he was about to leave I said to him: Did you not say, “I will teach you a surah that is the greatest surah in the Quran”? He said: “‘Praise be to Allah, Lord of the worlds.’ It is the seven oft-repeated ayat and the great Quran that I have been given.”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    },
+    {
+     "ref": "Sahih Muslim 395a",
+     "url": "https://sunnah.com/muslim:395a",
+     "narrator": "Narrator: Abu Hurayrah. Book 4 (Prayer), chapter on reciting al-Fatihah in every rak'ah; in-book reference Book 4, Hadith 41.",
+     "arabic": "\"‏ مَنْ صَلَّى صَلاَةً لَمْ يَقْرَأْ فِيهَا بِأُمِّ الْقُرْآنِ فَهْىَ خِدَاجٌ - ثَلاَثًا - غَيْرُ تَمَامٍ ‏\"‏ ‏.‏ فَقِيلَ لأَبِي هُرَيْرَةَ إِنَّا نَكُونُ وَرَاءَ الإِمَامِ ‏.‏ فَقَالَ اقْرَأْ بِهَا فِي نَفْسِكَ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏\"‏ قَالَ اللَّهُ تَعَالَى قَسَمْتُ الصَّلاَةَ بَيْنِي وَبَيْنَ عَبْدِي نِصْفَيْنِ وَلِعَبْدِي مَا سَأَلَ فَإِذَا قَالَ الْعَبْدُ ‏{‏ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ‏}‏ ‏.‏ قَالَ اللَّهُ تَعَالَى حَمِدَنِي عَبْدِي وَإِذَا قَالَ ‏{‏ الرَّحْمَنِ الرَّحِيمِ‏}‏ ‏.‏ قَالَ اللَّهُ تَعَالَى أَثْنَى عَلَىَّ عَبْدِي ‏.‏ وَإِذَا قَالَ ‏{‏ مَالِكِ يَوْمِ الدِّينِ‏}‏ ‏.‏ قَالَ مَجَّدَنِي عَبْدِي - وَقَالَ مَرَّةً فَوَّضَ إِلَىَّ عَبْدِي - فَإِذَا قَالَ ‏{‏ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ‏}‏ ‏.‏ قَالَ هَذَا بَيْنِي وَبَيْنَ عَبْدِي وَلِعَبْدِي مَا سَأَلَ ‏.‏ فَإِذَا قَالَ ‏{‏ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ \\* صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلاَ الضَّالِّينَ‏}‏ ‏.‏ قَالَ هَذَا لِعَبْدِي وَلِعَبْدِي مَا سَأَلَ ‏\"",
+     "translation": "“Whoever prays a prayer in which he does not recite the Mother of the Quran, it is deficient”, he said it three times, “incomplete.” Abu Hurayrah was told: We are sometimes behind the imam. He said: Recite it to yourself, for I heard the Messenger of Allah (peace be upon him) say: “Allah the Exalted said: I have divided the prayer between Me and My servant into two halves, and My servant will have what he asks. When the servant says, ‘Praise be to Allah, Lord of the worlds’, Allah the Exalted says: My servant has praised Me. When he says, ‘The Most Merciful, the Giver of mercy’, Allah the Exalted says: My servant has extolled Me. When he says, ‘Master of the Day of Judgment’, He says: My servant has glorified Me (and once he said: My servant has entrusted himself to Me). When he says, ‘You alone we worship and You alone we ask for help’, He says: This is between Me and My servant, and My servant will have what he asks. When he says, ‘Guide us to the straight path, the path of those You have favoured, not of those who earned anger nor of those who went astray’, He says: This is for My servant, and My servant will have what he asks.”",
+     "grade": "In Sahih Muslim.",
+     "notes": [
+      "“Recite it to yourself” is Abu Hurayrah's own answer. Whether a person praying behind an imam recites al-Fatihah is a question on which the schools of law differ. This report does not go into it."
+     ]
+    },
+    {
+     "ref": "Sahih al-Bukhari 5007",
+     "url": "https://sunnah.com/bukhari:5007",
+     "narrator": "Narrator: Abu Sa'id al-Khudri. Book 66 (Virtues of the Quran), chapter on the merit of the Opening of the Book; in-book reference Book 66, Hadith 29.",
+     "arabic": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ كُنَّا فِي مَسِيرٍ لَنَا فَنَزَلْنَا فَجَاءَتْ جَارِيَةٌ فَقَالَتْ إِنَّ سَيِّدَ الْحَىِّ سَلِيمٌ، وَإِنَّ نَفَرَنَا غُيَّبٌ فَهَلْ مِنْكُمْ رَاقٍ فَقَامَ مَعَهَا رَجُلٌ مَا كُنَّا نَأْبُنُهُ بِرُقْيَةٍ فَرَقَاهُ فَبَرَأَ فَأَمَرَ لَهُ بِثَلاَثِينَ شَاةً وَسَقَانَا لَبَنًا فَلَمَّا رَجَعَ قُلْنَا لَهُ أَكُنْتَ تُحْسِنُ رُقْيَةً أَوْ كُنْتَ تَرْقِي قَالَ لاَ مَا رَقَيْتُ إِلاَّ بِأُمِّ الْكِتَابِ‏.‏ قُلْنَا لاَ تُحْدِثُوا شَيْئًا حَتَّى نَأْتِيَ ـ أَوْ نَسْأَلَ ـ النَّبِيَّ صلى الله عليه وسلم فَلَمَّا قَدِمْنَا الْمَدِينَةَ ذَكَرْنَاهُ لِلنَّبِيِّ صلى الله عليه وسلم فَقَالَ ‏ \"‏ وَمَا كَانَ يُدْرِيهِ أَنَّهَا رُقْيَةٌ اقْسِمُوا وَاضْرِبُوا لِي بِسَهْمٍ ‏\"",
+     "translation": "We were on a journey and made a halt. A slave girl came and said: The chief of the tribe has been stung, and our men are away. Is there anyone among you who performs ruqyah? A man went with her whom we had not known for ruqyah. He recited over him and he recovered, and the chief ordered thirty sheep for him and gave us milk to drink. When he came back we said to him: Did you know ruqyah well, or did you use to perform it? He said: No, I recited nothing over him except the Mother of the Book. We said: Do nothing about it until we come to, or ask, the Prophet (peace be upon him). When we reached Madinah we mentioned it to the Prophet (peace be upon him), and he said: “How did he know that it is a ruqyah? Divide them up, and give me a share.”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    },
+    {
+     "ref": "Jami' al-Tirmidhi 2875",
+     "url": "https://sunnah.com/tirmidhi:2875",
+     "narrator": "Narrator: Abu Hurayrah. Book 45 (Virtues of the Quran), chapter on the merit of the Opening of the Book; in-book reference Book 45, Hadith 1. The Prophet is speaking to Ubayy ibn Ka'b.",
+     "arabic": "\"‏ تُحِبُّ أَنْ أُعَلِّمَكَ سُورَةً لَمْ يَنْزِلْ فِي التَّوْرَاةِ وَلاَ فِي الإِنْجِيلِ وَلاَ فِي الزَّبُورِ وَلاَ فِي الْفُرْقَانِ مِثْلُهَا ‏\"‏ ‏.‏ قَالَ نَعَمْ يَا رَسُولَ اللَّهِ ‏.‏ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ كَيْفَ تَقْرَأُ فِي الصَّلاَةِ ‏\"‏ ‏.‏ قَالَ فَقَرَأَ أُمَّ الْقُرْآنِ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ وَالَّذِي نَفْسِي بِيَدِهِ مَا أُنْزِلَتْ فِي التَّوْرَاةِ وَلاَ فِي الإِنْجِيلِ وَلاَ فِي الزَّبُورِ وَلاَ فِي الْفُرْقَانِ مِثْلُهَا وَإِنَّهَا سَبْعٌ مِنَ الْمَثَانِي وَالْقُرْآنُ الْعَظِيمُ الَّذِي أُعْطِيتُهُ ‏\"",
+     "translation": "He said: “Would you like me to teach you a surah the like of which has not been sent down in the Torah, the Gospel, the Psalms or the Furqan?” He said: Yes, Messenger of Allah. The Messenger of Allah (peace be upon him) said: “How do you recite in the prayer?” He recited the Mother of the Quran, and the Messenger of Allah (peace be upon him) said: “By the One in whose hand is my soul, nothing like it was sent down in the Torah, the Gospel, the Psalms or the Furqan. It is seven of the oft-repeated and the great Quran that I was given.”",
+     "grade": "On sunnah.com: Sahih (Darussalam). Al-Tirmidhi: hasan sahih. Gradings listed in the hadith dataset: Ahmad Shakir: Sahih; al-Albani: Sahih; Bashar Awad Ma'ruf: Hasan Sahih; Zubair Ali Za'i: Isnad Sahih.",
+     "notes": []
+    },
+    {
+     "ref": "Sahih al-Bukhari 756",
+     "url": "https://sunnah.com/bukhari:756",
+     "narrator": "Narrator: 'Ubadah ibn al-Samit. Book 10 (Call to Prayer), chapter on recitation by the imam and those behind him in every prayer; in-book reference Book 10, Hadith 150.",
+     "arabic": "عَنْ عُبَادَةَ بْنِ الصَّامِتِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ صَلاَةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ ‏\"",
+     "translation": "The Messenger of Allah (peace be upon him) said: “There is no prayer for whoever does not recite the Opening of the Book.”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "The names used in these hadith are the Opening of the Book (Fatihat al-Kitab), the Mother of the Quran or of the Book (Umm al-Quran, Umm al-Kitab), the seven oft-repeated (al-sab' al-mathani), and, in the words of Allah reported in Muslim 395a, simply “the prayer”.",
+    "Muslim 806, quoted under the last two ayat of al-Baqarah, names al-Fatihah as one of two lights given to no earlier prophet.",
+    "The ruqyah in Bukhari 5007 was done by a Companion and approved by the Prophet (peace be upon him)."
+   ],
+   "otherReports": []
+  },
+  {
+   "id": "entry-8",
+   "number": 8,
+   "group": "surahs",
+   "title": "Surat al-Baqarah and Surat Al 'Imran",
+   "subtitle": "surahs 2 and 3",
+   "singledOutFor": "Merit; protection",
+   "short": "Two hadith in Sahih Muslim single out al-Baqarah, alone and together with Al 'Imran.",
+   "segments": [
+    {
+     "surah": 2,
+     "from": 1,
+     "to": 286
+    },
+    {
+     "surah": 3,
+     "from": 1,
+     "to": 200
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih Muslim 780",
+     "url": "https://sunnah.com/muslim:780",
+     "narrator": "Narrator: Abu Hurayrah. Book 6 (Prayer of Travellers), chapter on praying voluntary prayers at home; in-book reference Book 6, Hadith 252.",
+     "arabic": "عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ تَجْعَلُوا بُيُوتَكُمْ مَقَابِرَ إِنَّ الشَّيْطَانَ يَنْفِرُ مِنَ الْبَيْتِ الَّذِي تُقْرَأُ فِيهِ سُورَةُ الْبَقَرَةِ ‏\"",
+     "translation": "The Messenger of Allah (peace be upon him) said: “Do not turn your houses into graveyards. Satan flees from the house in which Surat al-Baqarah is recited.”",
+     "grade": "In Sahih Muslim.",
+     "notes": []
+    },
+    {
+     "ref": "Sahih Muslim 804a",
+     "url": "https://sunnah.com/muslim:804a",
+     "narrator": "Narrator: Abu Umamah al-Bahili. Book 6 (Prayer of Travellers), chapter on the merit of reciting the Quran and Surat al-Baqarah; in-book reference Book 6, Hadith 302.",
+     "arabic": "حَدَّثَنِي أَبُو أُمَامَةَ، الْبَاهِلِيُّ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ اقْرَءُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ شَفِيعًا لأَصْحَابِهِ اقْرَءُوا الزَّهْرَاوَيْنِ الْبَقَرَةَ وَسُورَةَ آلِ عِمْرَانَ فَإِنَّهُمَا تَأْتِيَانِ يَوْمَ الْقِيَامَةِ كَأَنَّهُمَا غَمَامَتَانِ أَوْ كَأَنَّهُمَا غَيَايَتَانِ أَوْ كَأَنَّهُمَا فِرْقَانِ مِنْ طَيْرٍ صَوَافَّ تُحَاجَّانِ عَنْ أَصْحَابِهِمَا اقْرَءُوا سُورَةَ الْبَقَرَةِ فَإِنَّ أَخْذَهَا بَرَكَةٌ وَتَرْكَهَا حَسْرَةٌ وَلاَ تَسْتَطِيعُهَا الْبَطَلَةُ ‏\"‏ ‏.‏ قَالَ مُعَاوِيَةُ بَلَغَنِي أَنَّ الْبَطَلَةَ السَّحَرَةُ",
+     "translation": "I heard the Messenger of Allah (peace be upon him) say: “Recite the Quran, for it will come on the Day of Resurrection as an intercessor for its companions. Recite the two bright ones, al-Baqarah and Surat Al 'Imran, for they will come on the Day of Resurrection like two clouds, or two canopies, or two flocks of birds in ranks, pleading for their companions. Recite Surat al-Baqarah, for taking hold of it is a blessing and leaving it is a cause of regret, and al-batalah cannot overcome it.” Mu'awiyah said: I was told that al-batalah are the sorcerers.",
+     "grade": "In Sahih Muslim.",
+     "notes": [
+      "The explanation of al-batalah as sorcerers is the comment of Mu'awiyah, one of the narrators in the chain. It is not part of the Prophet's words."
+     ]
+    }
+   ],
+   "keepExact": [
+    "The two surahs together are called al-zahrawan, “the two bright ones”.",
+    "The wording that al-Baqarah is “the hump of the Quran” (Tirmidhi 2878) is in the “do not use” list."
+   ],
+   "otherReports": []
+  },
+  {
+   "id": "entry-9",
+   "number": 9,
+   "group": "surahs",
+   "title": "Surat al-Kahf",
+   "subtitle": "surah 18",
+   "singledOutFor": "Merit",
+   "short": "Besides the protection tied to its opening ayat, the six books carry one authentic report about the surah as a whole.",
+   "segments": [
+    {
+     "surah": 18,
+     "from": 1,
+     "to": 110
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih al-Bukhari 5011",
+     "url": "https://sunnah.com/bukhari:5011",
+     "narrator": "Narrator: al-Bara' ibn 'Azib. Book 66 (Virtues of the Quran), chapter on the merit of Surat al-Kahf; in-book reference Book 66, Hadith 33.",
+     "arabic": "عَنِ الْبَرَاءِ، قَالَ كَانَ رَجُلٌ يَقْرَأُ سُورَةَ الْكَهْفِ وَإِلَى جَانِبِهِ حِصَانٌ مَرْبُوطٌ بِشَطَنَيْنِ فَتَغَشَّتْهُ سَحَابَةٌ فَجَعَلَتْ تَدْنُو وَتَدْنُو وَجَعَلَ فَرَسُهُ يَنْفِرُ فَلَمَّا أَصْبَحَ أَتَى النَّبِيَّ صلى الله عليه وسلم فَذَكَرَ ذَلِكَ لَهُ فَقَالَ ‏ \"‏ تِلْكَ السَّكِينَةُ تَنَزَّلَتْ بِالْقُرْآنِ ‏\"",
+     "translation": "A man was reciting Surat al-Kahf, and beside him was a horse tied with two ropes. A cloud came over him and kept drawing nearer and nearer, and his horse began to shy. In the morning he came to the Prophet (peace be upon him) and told him about it. He said: “That was the tranquility (sakinah), which came down because of the Quran.”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "The man is not named in this text.",
+    "Protection from the Dajjal belongs to the first ten ayat; see “The first ten ayat of Surat al-Kahf”.",
+    "The well-known report about reciting al-Kahf on Friday is outside the six books. It is under “Other reports” below."
+   ],
+   "otherReports": [
+    {
+     "code": "B2",
+     "title": "Surat al-Kahf on Friday",
+     "refs": [
+      {
+       "label": "Mishkat al-Masabih 2175 on sunnah.com",
+       "url": "https://sunnah.com/mishkat:2175"
+      },
+      {
+       "label": "sunnah.com, “Special Virtues of the Qur'an's Chapters and Verses”, no. 36",
+       "url": "https://sunnah.com/virtues:36"
+      },
+      {
+       "label": "islamqa.info answer no. 10700",
+       "url": "https://islamqa.info/en/answers/10700"
+      },
+      {
+       "label": "HadithAnswers answer by Muhammad Abasoomar, hosted on islamqa.org, no. 122085",
+       "url": "https://islamqa.org/hanafi/hadithanswers/122085/authenticity-of-reciting-surah-kahf-on-thursday-night-friday/"
+      }
+     ],
+     "summary": "Whoever recites Surat al-Kahf on Friday, light shines for him between the two Fridays. A second wording speaks of the night before Friday and of light reaching to the Ka'bah.",
+     "gradings": [
+      "Mishkat al-Masabih cites al-Bayhaqi's al-Da'awat al-Kabir; the grade shown on the sunnah.com page is Hasan (al-Albani).",
+      "The islamqa.info answer reports Ibn Hajar calling it hasan and the strongest report about Surat al-Kahf, and al-Albani grading it sahih.",
+      "The HadithAnswers page says that al-Darimi records it as the statement of Abu Sa'id himself with an authentic chain, and that al-Nasa'i, al-Hakim and al-Tabarani record it as the words of the Prophet; it adds that al-Hakim graded his version sahih."
+     ],
+     "status": "Accepted by the scholars named. The open point is whether the words are the Prophet's or Abu Sa'id's own, and whether the time is the day or the night. The primary books were not opened, so the wording and numbers are NOT VERIFIED at the source.",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "id": "entry-10",
+   "number": 10,
+   "group": "surahs",
+   "title": "Surat al-Mulk",
+   "subtitle": "surah 67",
+   "singledOutFor": "Merit",
+   "short": "The authentic report about al-Mulk in the six books is about intercession. It does not mention the night, the bed or the grave.",
+   "segments": [
+    {
+     "surah": 67,
+     "from": 1,
+     "to": 30
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Jami' al-Tirmidhi 2891",
+     "url": "https://sunnah.com/tirmidhi:2891",
+     "narrator": "Narrator: Abu Hurayrah. Book 45 (Virtues of the Quran), chapter on the merit of Surat al-Mulk; in-book reference Book 45, Hadith 17.",
+     "arabic": "عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِنَّ سُورَةً مِنَ الْقُرْآنِ ثَلاَثُونَ آيَةً شَفَعَتْ لِرَجُلٍ حَتَّى غُفِرَ لَهُ وَهِيَ سُورَةُ تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ ‏\"",
+     "translation": "The Prophet (peace be upon him) said: “There is a surah of the Quran, thirty ayat long, that interceded for a man until he was forgiven. It is Surat ‘Blessed is He in whose hand is the dominion’.”",
+     "grade": "On sunnah.com: Hasan (Darussalam). Al-Tirmidhi: hasan. Gradings listed in the hadith dataset: Ahmad Shakir: Hasan; al-Albani: Hasan; Bashar Awad Ma'ruf: Hasan; Zubair Ali Za'i: Isnad Hasan.",
+     "notes": []
+    },
+    {
+     "ref": "Sunan Abi Dawud 1400",
+     "url": "https://sunnah.com/abudawud:1400",
+     "narrator": "Narrator: Abu Hurayrah. Book 6 (detailed rules of prayer in Ramadan), chapter on the number of ayat in a surah; in-book reference Book 6, Hadith 30.",
+     "arabic": "عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ سُورَةٌ مِنَ الْقُرْآنِ ثَلاَثُونَ آيَةً تَشْفَعُ لِصَاحِبِهَا حَتَّى يُغْفَرَ لَهُ ‏{‏ تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ ‏}‏ ‏\"",
+     "translation": "The Prophet (peace be upon him) said: “A surah of the Quran, thirty ayat long, intercedes for its companion until he is forgiven: ‘Blessed is He in whose hand is the dominion’.”",
+     "grade": "On sunnah.com: Hasan (al-Albani). Gradings listed in the hadith dataset: al-Albani: Hasan; Muhammad Muhyi al-Din Abd al-Hamid: Hasan; Shu'ayb al-Arna'ut: Hasan li-ghayrihi; Zubair Ali Za'i: Isnad Hasan.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "Al-Tirmidhi's wording is in the past tense, “interceded for a man”. Abu Dawud's is general, “intercedes for its companion”.",
+    "Reciting it every night before sleep rests on the hadith of Jabir, on which graders differ. It is under “Other reports” below.",
+    "Protection from the punishment of the grave rests on other reports: a hadith in al-Tirmidhi whose chain the listed graders call weak, and a statement of Ibn Mas'ud recorded outside the six books. Both are under “Other reports” below."
+   ],
+   "otherReports": [
+    {
+     "code": "A1",
+     "title": "Al-Sajdah and al-Mulk before sleep",
+     "refs": [
+      {
+       "label": "Jami' al-Tirmidhi 3404",
+       "url": "https://sunnah.com/tirmidhi:3404"
+      },
+      {
+       "label": "Jami' al-Tirmidhi 2892",
+       "url": "https://sunnah.com/tirmidhi:2892"
+      }
+     ],
+     "summary": "The Prophet (peace be upon him) would not sleep until he had recited Surat al-Sajdah (32) and Surat al-Mulk (67).",
+     "gradings": [
+      "sunnah.com shows two grades for the two places where al-Tirmidhi records it: Hasan (Darussalam) at 3404 and Da'if (Darussalam) at 2892.",
+      "Al-Tirmidhi gives no verdict of his own. At both places he records that Zuhayr asked Abu al-Zubayr whether he had heard it from Jabir, and Abu al-Zubayr answered that he had it from Safwan or Ibn Safwan.",
+      "The islamqa.info answer no. 191947 reports that al-Albani graded it sahih, and that Ibn Abi Hatim, al-Daraqutni and Ibn Hajar treated the chain as broken.",
+      "Hadith dataset, Tirmidhi 3404: Ahmad Shakir: Sahih; al-Albani: Sahih; Zubair Ali Za'i: Da'if.",
+      "Hadith dataset, Tirmidhi 2892: al-Albani: Da'if Maqtu'; Zubair Ali Za'i: Da'if."
+     ],
+     "status": "Graders differ: at least one accepts it and at least one calls it weak.",
+     "notes": [
+      "Under 2892 al-Tirmidhi adds a saying of Tawus, a Successor: the two surahs excel every other surah by seventy good deeds. The dataset's label “Da'if Maqtu'” at 2892 may refer to that saying; this was not confirmed."
+     ]
+    },
+    {
+     "code": "A9",
+     "title": "Al-Mulk heard from a grave: “it is the preventer”",
+     "refs": [
+      {
+       "label": "Jami' al-Tirmidhi 2890",
+       "url": "https://sunnah.com/tirmidhi:2890"
+      }
+     ],
+     "summary": "A Companion pitched his tent over a grave without knowing it and heard a person in it reciting Surat al-Mulk to the end. He told the Prophet (peace be upon him), who said: it is the preventer, it is the rescuer; it rescues him from the punishment of the grave.",
+     "gradings": [
+      "sunnah.com: Da'if (Darussalam).",
+      "Al-Tirmidhi: hasan gharib from this route.",
+      "Hadith dataset, Tirmidhi 2890: Ahmad Shakir: Da'if; al-Albani: Da'if; Zubair Ali Za'i: Da'if."
+     ],
+     "status": "Graders differ: at least one accepts it and at least one calls it weak.",
+     "notes": [
+      "Every later grader listed calls this chain weak; only al-Tirmidhi's own verdict is favourable. The link between al-Mulk and the grave is also carried by a statement of Ibn Mas'ud outside the six books; see B3."
+     ]
+    },
+    {
+     "code": "B3",
+     "title": "Surat al-Mulk and the punishment of the grave",
+     "refs": [
+      {
+       "label": "islamqa.info answer no. 191947",
+       "url": "https://islamqa.info/en/answers/191947"
+      },
+      {
+       "label": "sunnah.com, “Special Virtues of the Qur'an's Chapters and Verses”, no. 56",
+       "url": "https://sunnah.com/virtues:56"
+      }
+     ],
+     "summary": "Ibn Mas'ud described a man in his grave who is approached from his feet, his chest and his head, and each time is defended because he used to recite Surat al-Mulk; he called the surah “the preventer”, which keeps away the punishment of the grave.",
+     "gradings": [
+      "The islamqa.info answer treats the long statement, narrated through Sufyan al-Thawri, as the sound form, and stresses that it is Ibn Mas'ud's own words.",
+      "The same answer judges weak the wording “whoever recites it every night, Allah protects him from the punishment of the grave”, narrated through 'Arfajah ibn 'Abd al-Wahid, and treats a short form attributed to the Prophet as a narrator's mistake.",
+      "The sunnah.com collection gives the short form as the Prophet's words and cites Sahih al-Jami' (no. 1140) and Ibn Mardawayh for it.",
+      "Al-Tirmidhi 2890, which carries the same idea, is listed above as A9."
+     ],
+     "status": "The idea rests on a Companion's statement that the answer opened accepts. Its attribution to the Prophet is disputed. The primary books were not opened, so the wording and numbers are NOT VERIFIED at the source.",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "id": "entry-11",
+   "number": 11,
+   "group": "surahs",
+   "title": "Surat al-Fath",
+   "subtitle": "surah 48",
+   "singledOutFor": "Merit",
+   "short": "When Surat al-Fath came down on a journey, the Prophet (peace be upon him) told 'Umar how dear it was to him.",
+   "segments": [
+    {
+     "surah": 48,
+     "from": 1,
+     "to": 29
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih al-Bukhari 5012",
+     "url": "https://sunnah.com/bukhari:5012",
+     "narrator": "Narrator: 'Umar ibn al-Khattab, reported through Aslam. Book 66 (Virtues of the Quran), chapter on the merit of Surat al-Fath; in-book reference Book 66, Hadith 34. The end of a longer report.",
+     "arabic": "فَجِئْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم فَسَلَّمْتُ عَلَيْهِ فَقَالَ ‏\"‏ لَقَدْ أُنْزِلَتْ عَلَىَّ اللَّيْلَةَ سُورَةٌ لَهِيَ أَحَبُّ إِلَىَّ مِمَّا طَلَعَتْ عَلَيْهِ الشَّمْسُ ‏\"‏‏.‏ ثُمَّ قَرَأَ ‏{‏إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا‏}",
+     "translation": "… I came to the Messenger of Allah (peace be upon him) and greeted him, and he said: “Tonight a surah has been sent down to me that is dearer to me than everything the sun rises upon.” Then he recited: “Indeed, We have given you a clear victory.”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "The hadith tells how dear the surah was to him. It does not state a reward for reciting it, and should not be presented as one."
+   ],
+   "otherReports": []
+  },
+  {
+   "id": "entry-12",
+   "number": 12,
+   "group": "surahs",
+   "title": "Surat al-Takwir, Surat al-Infitar and Surat al-Inshiqaq",
+   "subtitle": "surahs 81, 82 and 84",
+   "singledOutFor": "Merit",
+   "short": "A hadith in al-Tirmidhi, graded hasan or sahih by the graders listed, points to three short surahs that describe the Day of Resurrection.",
+   "segments": [
+    {
+     "surah": 81,
+     "from": 1,
+     "to": 29
+    },
+    {
+     "surah": 82,
+     "from": 1,
+     "to": 19
+    },
+    {
+     "surah": 84,
+     "from": 1,
+     "to": 25
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Jami' al-Tirmidhi 3333",
+     "url": "https://sunnah.com/tirmidhi:3333",
+     "narrator": "Narrator: 'Abdullah ibn 'Umar. Book 47 (Tafsir), chapter on Surat al-Takwir; in-book reference Book 47, Hadith 385.",
+     "arabic": "سَمِعْتُ ابْنَ عُمَرَ، يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ مَنْ سَرَّهُ أَنْ يَنْظُرَ إِلَى يَوْمِ الْقِيَامَةِ كَأَنَّهُ رَأْىُ عَيْنٍ فَلْيَقْرَأْ ‏(‏ إِذَا الشَّمْسُ كُوِّرَتْ ‏)‏ و ‏(‏إِذَا السَّمَاءُ انْفَطَرَتْ ‏)‏ وَ ‏(‏إذَا السَّمَاءُ انْشَقَّتْ ‏)‏ ‏\"",
+     "translation": "The Messenger of Allah (peace be upon him) said: “Whoever would like to look at the Day of Resurrection as if seeing it with his own eyes, let him recite ‘When the sun is wound up’, ‘When the sky breaks apart’ and ‘When the sky is split open’.”",
+     "grade": "On sunnah.com: Hasan (Darussalam). Al-Tirmidhi: hasan gharib. Gradings listed in the hadith dataset: Ahmad Shakir: Sahih; al-Albani: Sahih; Zubair Ali Za'i: Isnad Hasan.",
+     "notes": [
+      "Al-Tirmidhi adds that Hisham ibn Yusuf and others narrated it with the same chain and mentioned only Surat al-Takwir."
+     ]
+    }
+   ],
+   "keepExact": [
+    "The hadith is about what these surahs make the reciter see. It does not state a reward."
+   ],
+   "otherReports": []
+  },
+  {
+   "id": "entry-13",
+   "number": 13,
+   "group": "surahs",
+   "title": "Surat al-Kafirun",
+   "subtitle": "surah 109",
+   "singledOutFor": "Protection; before sleep",
+   "short": "The Prophet (peace be upon him) told a Companion to recite al-Kafirun and then sleep on it.",
+   "segments": [
+    {
+     "surah": 109,
+     "from": 1,
+     "to": 6
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sunan Abi Dawud 5055",
+     "url": "https://sunnah.com/abudawud:5055",
+     "narrator": "Narrator: Nawfal, reported through his son Farwah. Book 43 (Manners), chapter on what to say when going to sleep; in-book reference Book 43, Hadith 283.",
+     "arabic": "عَنْ فَرْوَةَ بْنِ نَوْفَلٍ، عَنْ أَبِيهِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ لِنَوْفَلٍ ‏\"‏ اقْرَأْ ‏{‏ قُلْ يَا أَيُّهَا الْكَافِرُونَ ‏}‏ ثُمَّ نَمْ عَلَى خَاتِمَتِهَا فَإِنَّهَا بَرَاءَةٌ مِنَ الشِّرْكِ ‏\"",
+     "translation": "The Prophet (peace be upon him) said to Nawfal: “Recite ‘Say: O disbelievers’, then sleep at its end, for it is a declaration of freedom from associating partners with Allah.”",
+     "grade": "On sunnah.com: Sahih (al-Albani). Gradings listed in the hadith dataset: al-Albani: Sahih; Muhammad Muhyi al-Din Abd al-Hamid: Sahih; Shu'ayb al-Arna'ut: Hasan; Zubair Ali Za'i: Hasan.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "The same surah was recited, with al-Ikhlas, in the two rak'ahs before Fajr and in Witr; see the table of fixed times below.",
+    "Reports that it equals a quarter of the Quran are under “Other reports” below."
+   ],
+   "otherReports": [
+    {
+     "code": "A4",
+     "title": "Al-Zalzalah as half of the Quran, al-Kafirun as a quarter",
+     "refs": [
+      {
+       "label": "Jami' al-Tirmidhi 2893",
+       "url": "https://sunnah.com/tirmidhi:2893"
+      },
+      {
+       "label": "Jami' al-Tirmidhi 2894",
+       "url": "https://sunnah.com/tirmidhi:2894"
+      },
+      {
+       "label": "Jami' al-Tirmidhi 2895",
+       "url": "https://sunnah.com/tirmidhi:2895"
+      }
+     ],
+     "summary": "In 2893 and 2894: “When the earth is shaken” equals half of the Quran, “Say: He is Allah, the One” a third, and “Say: O disbelievers” a quarter. In 2895 the Prophet asks a man who has nothing to marry with whether he knows al-Ikhlas (a third), al-Nasr (a quarter), al-Kafirun (a quarter) and al-Zalzalah (a quarter), and tells him to marry.",
+     "gradings": [
+      "sunnah.com: Da'if (Darussalam) at all three numbers.",
+      "Al-Tirmidhi: gharib at 2893 (known only through al-Hasan ibn Salm) and at 2894 (known only through Yaman ibn al-Mughirah); hasan at 2895.",
+      "Hadith dataset, Tirmidhi 2893: Ahmad Shakir: Hasan; al-Albani: Da'if; Bashar Awad Ma'ruf: Hasan; Zubair Ali Za'i: Da'if.",
+      "Hadith dataset, Tirmidhi 2894: Ahmad Shakir: Sahih; al-Albani: Sahih; Zubair Ali Za'i: Da'if.",
+      "Hadith dataset, Tirmidhi 2895: Ahmad Shakir: Da'if; al-Albani: Da'if; Zubair Ali Za'i: Da'if."
+     ],
+     "status": "Graders differ: at least one accepts it and at least one calls it weak.",
+     "notes": [
+      "That al-Ikhlas equals a third of the Quran does not depend on these reports. It stands on Bukhari 5013 and Muslim 811a. The standing of al-Kafirun rests on Abu Dawud 5055."
+     ]
+    },
+    {
+     "code": "A8",
+     "title": "Al-Kafirun and al-Ikhlas in the two rak'ahs after Maghrib",
+     "refs": [
+      {
+       "label": "Jami' al-Tirmidhi 431",
+       "url": "https://sunnah.com/tirmidhi:431"
+      }
+     ],
+     "summary": "Ibn Mas'ud said he could not count how many times he heard the Prophet (peace be upon him) recite al-Kafirun and al-Ikhlas in the two rak'ahs after Maghrib and the two rak'ahs before Fajr.",
+     "gradings": [
+      "sunnah.com shows no grade.",
+      "Al-Tirmidhi: gharib, known only through 'Abd al-Malik ibn Ma'dan from 'Asim.",
+      "Hadith dataset, Tirmidhi 431: Ahmad Shakir: Hasan Sahih; al-Albani: Hasan Sahih; Zubair Ali Za'i: Da'if."
+     ],
+     "status": "Graders differ: at least one accepts it and at least one calls it weak.",
+     "notes": [
+      "The same two surahs in the two rak'ahs before Fajr are established separately by Muslim 726."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "entry-14",
+   "number": 14,
+   "group": "surahs",
+   "title": "Surat al-Ikhlas",
+   "subtitle": "surah 112",
+   "singledOutFor": "Merit",
+   "short": "Four authentic reports single out “Say: He is Allah, the One”: two on its weight and two on love of it.",
+   "segments": [
+    {
+     "surah": 112,
+     "from": 1,
+     "to": 4
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih al-Bukhari 5013",
+     "url": "https://sunnah.com/bukhari:5013",
+     "narrator": "Narrator: Abu Sa'id al-Khudri. Book 66 (Virtues of the Quran), chapter on the merit of “Say: He is Allah, the One”; in-book reference Book 66, Hadith 35.",
+     "arabic": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَجُلاً، سَمِعَ رَجُلاً، يَقْرَأُ ‏{‏قُلْ هُوَ اللَّهُ أَحَدٌ‏}‏ يُرَدِّدُهَا فَلَمَّا أَصْبَحَ جَاءَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَذَكَرَ ذَلِكَ لَهُ وَكَأَنَّ الرَّجُلَ يَتَقَالُّهَا فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ وَالَّذِي نَفْسِي بِيَدِهِ إِنَّهَا لَتَعْدِلُ ثُلُثَ الْقُرْآنِ ‏\"",
+     "translation": "A man heard another man reciting “Say: He is Allah, the One”, repeating it. In the morning he came to the Messenger of Allah (peace be upon him) and mentioned it to him, as if he thought it little. The Messenger of Allah (peace be upon him) said: “By the One in whose hand is my soul, it equals a third of the Quran.”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    },
+    {
+     "ref": "Sahih Muslim 811a",
+     "url": "https://sunnah.com/muslim:811a",
+     "narrator": "Narrator: Abu al-Darda'. Book 6 (Prayer of Travellers), chapter on the merit of reciting “Say: He is Allah, the One”; in-book reference Book 6, Hadith 314.",
+     "arabic": "عَنْ أَبِي الدَّرْدَاءِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ أَيَعْجِزُ أَحَدُكُمْ أَنْ يَقْرَأَ فِي لَيْلَةٍ ثُلُثَ الْقُرْآنِ ‏\" قَالُوا : وَكَيْفَ يَقْرَأْ ثُلُثَ الْقُرْآنِ ؟ قَالَ : \" قُلْ هُوَ اللَّهُ أَحَدٌ تَعْدِلُ ثُلُثَ الْقُرْآنِ \"",
+     "translation": "The Prophet (peace be upon him) said: “Is any of you unable to recite a third of the Quran in a night?” They said: How can one recite a third of the Quran? He said: “‘Say: He is Allah, the One’ equals a third of the Quran.”",
+     "grade": "In Sahih Muslim.",
+     "notes": []
+    },
+    {
+     "ref": "Sahih al-Bukhari 7375",
+     "url": "https://sunnah.com/bukhari:7375",
+     "narrator": "Narrator: 'A'ishah. Book 97 (Tawhid), chapter on the Prophet calling his community to the oneness of Allah; in-book reference Book 97, Hadith 5.",
+     "arabic": "عَنْ عَائِشَةَ أَنَّ النَّبِيَّ صلى الله عليه وسلم بَعَثَ رَجُلاً عَلَى سَرِيَّةٍ، وَكَانَ يَقْرَأُ لأَصْحَابِهِ فِي صَلاَتِهِ فَيَخْتِمُ بِ ـ ‏{‏قُلْ هُوَ اللَّهُ أَحَدٌ‏}‏ فَلَمَّا رَجَعُوا ذَكَرُوا ذَلِكَ لِلنَّبِيِّ صلى الله عليه وسلم فَقَالَ ‏\"‏ سَلُوهُ لأَىِّ شَىْءٍ يَصْنَعُ ذَلِكَ ‏\"‏‏.‏ فَسَأَلُوهُ فَقَالَ لأَنَّهَا صِفَةُ الرَّحْمَنِ، وَأَنَا أُحِبُّ أَنْ أَقْرَأَ بِهَا‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ أَخْبِرُوهُ أَنَّ اللَّهَ يُحِبُّهُ ‏\"",
+     "translation": "The Prophet (peace be upon him) sent a man in command of a detachment. He used to lead his companions in prayer and end his recitation with “Say: He is Allah, the One”. When they returned they mentioned that to the Prophet (peace be upon him), and he said: “Ask him why he does that.” They asked him, and he said: Because it is the description of the Most Merciful, and I love to recite it. The Prophet (peace be upon him) said: “Tell him that Allah loves him.”",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    },
+    {
+     "ref": "Jami' al-Tirmidhi 2901",
+     "url": "https://sunnah.com/tirmidhi:2901",
+     "narrator": "Narrator: Anas ibn Malik. Book 45 (Virtues of the Quran), chapter on Surat al-Ikhlas; in-book reference Book 45, Hadith 27.",
+     "arabic": "عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كَانَ رَجُلٌ مِنَ الأَنْصَارِ يَؤُمُّهُمْ فِي مَسْجِدِ قُبَاءَ فَكَانَ كُلَّمَا افْتَتَحَ سُورَةً يَقْرَأُ لَهُمْ فِي الصَّلاَةِ يَقْرَأَ بِهَا افْتَتَحَ بِـ ‏(‏قُلْ هُوَ اللَّهُ أَحَدٌ ‏)‏ حَتَّى يَفْرُغَ مِنْهَا ثُمَّ يَقْرَأُ بِسُورَةٍ مَعَهَا وَكَانَ يَصْنَعُ ذَلِكَ فِي كُلِّ رَكْعَةٍ فَكَلَّمَهُ أَصْحَابُهُ فَقَالُوا إِنَّكَ تَقْرَأُ بِهَذِهِ السُّورَةِ ثُمَّ لاَ تَرَى أَنَّهَا تُجْزِيكَ حَتَّى تَقْرَأَ بِسُورَةٍ أُخْرَى فَإِمَّا أَنْ تَقْرَأَ بِهَا وَإِمَّا أَنْ تَدَعَهَا وَتَقْرَأَ بِسُورَةٍ أُخْرَى ‏.‏ قَالَ مَا أَنَا بِتَارِكِهَا إِنْ أَحْبَبْتُمْ أَنْ أَؤُمَّكُمْ بِهَا فَعَلْتُ وَإِنْ كَرِهْتُمْ تَرَكْتُكُمْ ‏.‏ وَكَانُوا يَرَوْنَهُ أَفْضَلَهُمْ وَكَرِهُوا أَنْ يَؤُمَّهُمْ غَيْرُهُ فَلَمَّا أَتَاهُمُ النَّبِيُّ صلى الله عليه وسلم أَخْبَرُوهُ الْخَبَرَ فَقَالَ ‏\"‏ يَا فُلاَنُ مَا يَمْنَعُكَ مِمَّا يَأْمُرُ بِهِ أَصْحَابُكَ وَمَا يَحْمِلُكَ أَنْ تَقْرَأَ هَذِهِ السُّورَةَ فِي كُلِّ رَكْعَةٍ ‏\"‏ ‏.‏ فَقَالَ يَا رَسُولَ اللَّهِ إِنِّي أُحِبُّهَا ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِنَّ حُبَّهَا أَدْخَلَكَ الْجَنَّةَ ‏\"",
+     "translation": "A man of the Ansar used to lead them in prayer in the mosque of Quba'. Whenever he began a surah to recite for them in the prayer, he first recited “Say: He is Allah, the One” to its end and then recited another surah with it, and he did that in every rak'ah. His companions spoke to him and said: You recite this surah and then do not think it enough until you recite another. Either recite it alone, or leave it and recite another surah. He said: I will not leave it. If you would like me to lead you with it, I will; and if you dislike that, I will leave you. They regarded him as the best of them and did not want anyone else to lead them. When the Prophet (peace be upon him) came to them they told him what had happened, and he said: “So-and-so, what keeps you from doing what your companions tell you, and what makes you recite this surah in every rak'ah?” He said: Messenger of Allah, I love it. The Messenger of Allah (peace be upon him) said: “Your love of it has admitted you to Paradise.”",
+     "grade": "On sunnah.com: Sahih (Darussalam). Al-Tirmidhi: hasan gharib sahih from this route. Gradings listed in the hadith dataset: Ahmad Shakir: Hasan Sahih; al-Albani: Hasan Sahih; Bashar Awad Ma'ruf: Hasan; Zubair Ali Za'i: Sahih Bukhari.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "“Equals a third of the Quran” is all the hadith say. In what sense it equals a third is a question for a scholar.",
+    "The two reports on love of the surah are two different incidents: a commander of a detachment, and an imam at Quba'.",
+    "Its recitation at bedtime and in the morning and evening comes with al-Falaq and al-Nas; see the next entry."
+   ],
+   "otherReports": []
+  },
+  {
+   "id": "entry-15",
+   "number": 15,
+   "group": "surahs",
+   "title": "Surat al-Falaq and Surat al-Nas, with al-Ikhlas",
+   "subtitle": "surahs 113 and 114, with 112",
+   "singledOutFor": "Protection; fixed times",
+   "short": "The two surahs of refuge, al-Falaq and al-Nas, are singled out in Sahih Muslim, and with al-Ikhlas they have more fixed times of recitation than any other surahs.",
+   "segments": [
+    {
+     "surah": 113,
+     "from": 1,
+     "to": 5
+    },
+    {
+     "surah": 114,
+     "from": 1,
+     "to": 6
+    },
+    {
+     "surah": 112,
+     "from": 1,
+     "to": 4
+    }
+   ],
+   "hadiths": [
+    {
+     "ref": "Sahih Muslim 814a",
+     "url": "https://sunnah.com/muslim:814a",
+     "narrator": "Narrator: 'Uqbah ibn 'Amir. Book 6 (Prayer of Travellers), chapter on the merit of reciting the two surahs of refuge; in-book reference Book 6, Hadith 319.",
+     "arabic": "عَنْ عُقْبَةَ بْنِ عَامِرٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ أَلَمْ تَرَ آيَاتٍ أُنْزِلَتِ اللَّيْلَةَ لَمْ يُرَ مِثْلُهُنَّ قَطُّ ‏{‏ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ‏}‏ وَ ‏{‏ قُلْ أَعُوذُ بِرَبِّ النَّاسِ‏}‏ ‏\"",
+     "translation": "The Messenger of Allah (peace be upon him) said: “Have you not seen ayat sent down tonight, the like of which has never been seen? ‘Say: I seek refuge in the Lord of the daybreak’ and ‘Say: I seek refuge in the Lord of mankind’.”",
+     "grade": "In Sahih Muslim.",
+     "notes": []
+    },
+    {
+     "ref": "Sahih al-Bukhari 5017",
+     "url": "https://sunnah.com/bukhari:5017",
+     "narrator": "Narrator: 'A'ishah. Book 66 (Virtues of the Quran), chapter on the merit of the surahs of refuge; in-book reference Book 66, Hadith 39.",
+     "arabic": "عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ ثُمَّ نَفَثَ فِيهِمَا فَقَرَأَ فِيهِمَا ‏{‏قُلْ هُوَ اللَّهُ أَحَدٌ‏}‏ وَ‏{‏قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ‏}‏ وَ‏{‏قُلْ أَعُوذُ بِرَبِّ النَّاسِ‏}‏ ثُمَّ يَمْسَحُ بِهِمَا مَا اسْتَطَاعَ مِنْ جَسَدِهِ يَبْدَأُ بِهِمَا عَلَى رَأْسِهِ وَوَجْهِهِ وَمَا أَقْبَلَ مِنْ جَسَدِهِ يَفْعَلُ ذَلِكَ ثَلاَثَ مَرَّاتٍ",
+     "translation": "Every night, when the Prophet (peace be upon him) went to his bed, he joined his palms, blew into them and recited into them “Say: He is Allah, the One”, “Say: I seek refuge in the Lord of the daybreak” and “Say: I seek refuge in the Lord of mankind”. Then he wiped with them whatever he could of his body, beginning with his head, his face and the front of his body. He did that three times.",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": [
+      "The published English on sunnah.com puts the blowing after the reciting. The translation here keeps the order of the Arabic."
+     ]
+    },
+    {
+     "ref": "Sahih al-Bukhari 5016",
+     "url": "https://sunnah.com/bukhari:5016",
+     "narrator": "Narrator: 'A'ishah. Same chapter; in-book reference Book 66, Hadith 38.",
+     "arabic": "عَنْ عَائِشَةَ، رضى الله عنها أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا اشْتَكَى يَقْرَأُ عَلَى نَفْسِهِ بِالْمُعَوِّذَاتِ وَيَنْفُثُ، فَلَمَّا اشْتَدَّ وَجَعُهُ كُنْتُ أَقْرَأُ عَلَيْهِ وَأَمْسَحُ بِيَدِهِ رَجَاءَ بَرَكَتِهَا",
+     "translation": "When the Messenger of Allah (peace be upon him) fell ill, he would recite the Mu'awwidhat over himself and blow. When his pain became severe, I would recite over him and wipe with his own hand, hoping for its blessing.",
+     "grade": "In Sahih al-Bukhari.",
+     "notes": []
+    },
+    {
+     "ref": "Sunan Abi Dawud 5082",
+     "url": "https://sunnah.com/abudawud:5082",
+     "narrator": "Narrator: 'Abdullah ibn Khubayb. Book 43 (Manners), chapter on what to say in the morning; in-book reference Book 43, Hadith 310.",
+     "arabic": "عَنْ مُعَاذِ بْنِ عَبْدِ اللَّهِ بْنِ خُبَيْبٍ، عَنْ أَبِيهِ، أَنَّهُ قَالَ خَرَجْنَا فِي لَيْلَةِ مَطَرٍ وَظُلْمَةٍ شَدِيدَةٍ نَطْلُبُ رَسُولَ اللَّهِ صلى الله عليه وسلم لِيُصَلِّيَ لَنَا فَأَدْرَكْنَاهُ فَقَالَ ‏\"‏ أَصَلَّيْتُمْ ‏\"‏ ‏.‏ فَلَمْ أَقُلْ شَيْئًا فَقَالَ ‏\"‏ قُلْ ‏\"‏ ‏.‏ فَلَمْ أَقُلْ شَيْئًا ثُمَّ قَالَ ‏\"‏ قُلْ ‏\"‏ ‏.‏ فَلَمْ أَقُلْ شَيْئًا ثُمَّ قَالَ ‏\"‏ قُلْ ‏\"‏ ‏.‏ فَقُلْتُ يَا رَسُولَ اللَّهِ مَا أَقُولُ قَالَ ‏\"‏ ‏{‏ قُلْ هُوَ اللَّهُ أَحَدٌ ‏}‏ وَالْمُعَوِّذَتَيْنِ حِينَ تُمْسِي وَحِينَ تُصْبِحُ ثَلاَثَ مَرَّاتٍ تَكْفِيكَ مِنْ كُلِّ شَىْءٍ ‏\"",
+     "translation": "We went out on a rainy and very dark night looking for the Messenger of Allah (peace be upon him) so that he could lead us in prayer. We found him, and he said: “Have you prayed?” I said nothing. He said: “Say.” I said nothing. Then he said: “Say.” I said nothing. Then he said: “Say.” I said: Messenger of Allah, what should I say? He said: “‘Say: He is Allah, the One’ and the two surahs of refuge, three times in the evening and in the morning. They will suffice you against everything.”",
+     "grade": "On sunnah.com: Hasan (al-Albani). Gradings listed in the hadith dataset: al-Albani: Hasan; Muhammad Muhyi al-Din Abd al-Hamid: Hasan; Shu'ayb al-Arna'ut: Hasan Sahih; Zubair Ali Za'i: Isnad Hasan.",
+     "notes": []
+    },
+    {
+     "ref": "Sunan Abi Dawud 1523",
+     "url": "https://sunnah.com/abudawud:1523",
+     "narrator": "Narrator: 'Uqbah ibn 'Amir. Book 8 (detailed rules of Witr), chapter on seeking forgiveness; in-book reference Book 8, Hadith 108.",
+     "arabic": "عَنْ عُقْبَةَ بْنِ عَامِرٍ، قَالَ أَمَرَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم أَنْ أَقْرَأَ بِالْمُعَوِّذَاتِ دُبُرَ كُلِّ صَلاَةٍ",
+     "translation": "The Messenger of Allah (peace be upon him) told me to recite the Mu'awwidhat after every prayer.",
+     "grade": "On sunnah.com: Sahih (al-Albani). Gradings listed in the hadith dataset: al-Albani: Sahih; Muhammad Muhyi al-Din Abd al-Hamid: Sahih; Shu'ayb al-Arna'ut: Hasan; Zubair Ali Za'i: Isnad Hasan.",
+     "notes": []
+    }
+   ],
+   "keepExact": [
+    "The two surahs are called al-Mu'awwidhatan, “the two that give refuge”. Bukhari 5016 and Abu Dawud 1523 use the plural, al-Mu'awwidhat. Whether the plural takes in al-Ikhlas is a question for a scholar: the English on sunnah.com explains the word as al-Falaq and al-Nas under Bukhari 5016, and as the last three surahs of the Quran under Abu Dawud 1523."
+   ],
+   "otherReports": []
+  }
+ ],
+ "notUsed": [
+  {
+   "code": "C1",
+   "title": "Ya-Sin as “the heart of the Quran”",
+   "refs": [
+    {
+     "label": "Jami' al-Tirmidhi 2887",
+     "url": "https://sunnah.com/tirmidhi:2887"
+    }
+   ],
+   "summary": "Everything has a heart, and the heart of the Quran is Ya-Sin; whoever recites Ya-Sin, Allah writes for him the recitation of the Quran ten times.",
+   "gradings": [
+    "sunnah.com: Da'if (Darussalam).",
+    "Al-Tirmidhi: gharib; he says the narrator Harun Abu Muhammad is an unknown shaykh.",
+    "Hadith dataset, Tirmidhi 2887: al-Albani: Mawdu'; Bashar Awad Ma'ruf: Da'if; Zubair Ali Za'i: Da'if."
+   ],
+   "status": "Do not use: graded weak or fabricated by every grader listed.",
+   "notes": [
+    "The searches run for this report found no sahih or hasan hadith in the six books that gives Ya-Sin a special reward."
+   ]
+  },
+  {
+   "code": "C2",
+   "title": "Al-Dukhan at night: seventy thousand angels",
+   "refs": [
+    {
+     "label": "Jami' al-Tirmidhi 2888",
+     "url": "https://sunnah.com/tirmidhi:2888"
+    }
+   ],
+   "summary": "Whoever recites Ha-Mim al-Dukhan at night, seventy thousand angels ask forgiveness for him by morning.",
+   "gradings": [
+    "sunnah.com: Da'if (Darussalam).",
+    "Al-Tirmidhi: gharib; he says 'Umar ibn Abi Khath'am is weakened and quotes al-Bukhari calling his hadith rejected (munkar).",
+    "Hadith dataset, Tirmidhi 2888: Ahmad Shakir: Mawdu'; al-Albani: Mawdu'; Bashar Awad Ma'ruf: Da'if; Zubair Ali Za'i: Da'if."
+   ],
+   "status": "Do not use: graded weak or fabricated by every grader listed.",
+   "notes": []
+  },
+  {
+   "code": "C3",
+   "title": "Al-Dukhan on the night of Friday: forgiveness",
+   "refs": [
+    {
+     "label": "Jami' al-Tirmidhi 2889",
+     "url": "https://sunnah.com/tirmidhi:2889"
+    }
+   ],
+   "summary": "Whoever recites Ha-Mim al-Dukhan on the night of Friday is forgiven.",
+   "gradings": [
+    "sunnah.com: Da'if (Darussalam).",
+    "Al-Tirmidhi: gharib; he says Hisham Abu al-Miqdam is weakened and that al-Hasan did not hear from Abu Hurayrah.",
+    "Hadith dataset, Tirmidhi 2889: Ahmad Shakir: Da'if; al-Albani: Da'if; Bashar Awad Ma'ruf: Da'if; Zubair Ali Za'i: Da'if."
+   ],
+   "status": "Do not use: graded weak or fabricated by every grader listed.",
+   "notes": []
+  },
+  {
+   "code": "C4",
+   "title": "The last three ayat of al-Hashr in the morning",
+   "refs": [
+    {
+     "label": "Jami' al-Tirmidhi 2922",
+     "url": "https://sunnah.com/tirmidhi:2922"
+    }
+   ],
+   "summary": "Whoever says in the morning, three times, the words of seeking refuge with Allah from Satan and then recites three ayat from the end of Surat al-Hashr has seventy thousand angels praying for him until evening, and dies a martyr if he dies that day; the same holds for the evening.",
+   "gradings": [
+    "sunnah.com: Da'if (Darussalam).",
+    "Al-Tirmidhi: gharib, known only through this one chain.",
+    "Hadith dataset, Tirmidhi 2922: Ahmad Shakir: Da'if; al-Albani: Da'if; Zubair Ali Za'i: Da'if."
+   ],
+   "status": "Do not use: graded weak or fabricated by every grader listed.",
+   "notes": []
+  },
+  {
+   "code": "C5",
+   "title": "The opening of Ghafir with Ayat al-Kursi, morning and evening",
+   "refs": [
+    {
+     "label": "Jami' al-Tirmidhi 2879",
+     "url": "https://sunnah.com/tirmidhi:2879"
+    }
+   ],
+   "summary": "Whoever recites Ha-Mim al-Mu'min (Surat Ghafir) up to “to Him is the return” together with Ayat al-Kursi in the morning is protected by them until evening, and whoever recites them in the evening is protected until morning.",
+   "gradings": [
+    "sunnah.com: Da'if (Darussalam).",
+    "Al-Tirmidhi: gharib; he says some scholars criticized 'Abd al-Rahman ibn Abi Bakr al-Mulayki for his memory.",
+    "Hadith dataset, Tirmidhi 2879: Ahmad Shakir: Da'if; al-Albani: Da'if; Zubair Ali Za'i: Da'if."
+   ],
+   "status": "Do not use: graded weak or fabricated by every grader listed.",
+   "notes": [
+    "Protection through Ayat al-Kursi at bedtime stands on Bukhari 5010 and does not need this report."
+   ]
+  },
+  {
+   "code": "C6",
+   "title": "Al-Baqarah as “the hump of the Quran” and Ayat al-Kursi as “the master of its ayat”",
+   "refs": [
+    {
+     "label": "Jami' al-Tirmidhi 2878",
+     "url": "https://sunnah.com/tirmidhi:2878"
+    }
+   ],
+   "summary": "Everything has a hump, and the hump of the Quran is Surat al-Baqarah; in it is an ayah that is the master of the ayat of the Quran, Ayat al-Kursi.",
+   "gradings": [
+    "sunnah.com: Da'if (Darussalam).",
+    "Al-Tirmidhi: gharib, known only through Hakim ibn Jubayr, whom Shu'bah criticized and weakened.",
+    "Hadith dataset, Tirmidhi 2878: Ahmad Shakir: Da'if; al-Albani: Da'if; Bashar Awad Ma'ruf: Da'if; Zubair Ali Za'i: Da'if."
+   ],
+   "status": "Do not use: graded weak or fabricated by every grader listed.",
+   "notes": [
+    "Only this wording is set aside. The rank of Ayat al-Kursi stands on Muslim 810, and the effect of al-Baqarah on a house on Muslim 780."
+   ]
+  }
+ ]
+}

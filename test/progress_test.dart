@@ -38,4 +38,15 @@ void main() {
     final again = await _container();
     expect(again.read(progressProvider).of(67), (memorized: 5, learning: 2));
   });
+
+  test('progress of a passage counts only its verses', () async {
+    final c = await _container();
+    c.read(progressProvider.notifier)
+      ..set(2, [254, 255, 256], MemoryStatus.memorized)
+      ..set(2, [285], MemoryStatus.learning);
+    final p = c.read(progressProvider);
+    expect(p.ofVerses(2, 255, 255), (memorized: 1, learning: 0));
+    expect(p.ofVerses(2, 285, 286), (memorized: 0, learning: 1));
+    expect(p.ofVerses(18, 1, 10), (memorized: 0, learning: 0));
+  });
 }

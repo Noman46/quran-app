@@ -26,4 +26,5 @@ class ReciterController extends Notifier<Reciter> {
 
 /// A surah's verses, with the audio of the chosen reciter.
 final versesProvider = FutureProvider.family<List<Verse>, int>(
-    (ref, surah) => ref.watch(quranApiProvider).fetchVerses(surah, reciter: ref.watch(reciterProvider).id));
+  (ref, surah) => ref.watch(quranApiProvider).fetchVerses(surah, reciter: ref.watch(reciterProvider).id),
+);

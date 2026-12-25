@@ -16,15 +16,16 @@ class QuranApi {
   QuranApi([http.Client? client]) : _client = client ?? http.Client();
 
   final http.Client _client;
+
   /// The Bismillah by each reciter, fetched once.
   final _bismillah = <String, Future<Verse>>{};
 
   static List<String> _editions(String reciter) => [
-        Config.arabicText,
-        Config.translationText,
-        reciter,
-        Config.translationVoice,
-      ];
+    Config.arabicText,
+    Config.translationText,
+    reciter,
+    Config.translationVoice,
+  ];
 
   Future<List<SurahInfo>> fetchSurahs() async {
     final data = await _get('/surah') as List;
@@ -57,9 +58,10 @@ class QuranApi {
 
   Future<Verse> _fetchBismillah(String reciter) async {
     final ayah = await _get('/ayah/1:1/editions/${_editions(reciter).join(',')}') as List;
-    Map<String, dynamic> of(String id) => ayah
-        .cast<Map<String, dynamic>>()
-        .firstWhere((a) => (a['edition'] as Map)['identifier'] == id, orElse: () => throw QuranApiException('Missing edition $id'));
+    Map<String, dynamic> of(String id) => ayah.cast<Map<String, dynamic>>().firstWhere(
+      (a) => (a['edition'] as Map)['identifier'] == id,
+      orElse: () => throw QuranApiException('Missing edition $id'),
+    );
     return Verse(
       number: 0,
       arabic: _clean(of(Config.arabicText)['text'] as String),
@@ -76,9 +78,7 @@ class QuranApi {
       for (final e in (data as List).cast<Map<String, dynamic>>())
         (e['edition'] as Map)['identifier'] as String: (e['ayahs'] as List).cast<Map<String, dynamic>>(),
     };
-    final lists = [
-      for (final id in _editions(reciter)) byId[id] ?? (throw QuranApiException('Missing edition $id')),
-    ];
+    final lists = [for (final id in _editions(reciter)) byId[id] ?? (throw QuranApiException('Missing edition $id'))];
     final [arabic, translation, recitation, voice] = lists;
     if (arabic.isEmpty || lists.any((l) => l.length != arabic.length)) {
       throw QuranApiException('Text and audio have different verse counts');
@@ -114,6 +114,19 @@ class QuranApi {
 
   // The API's Arabic text of 1:1 starts with a byte-order mark.
   static String _clean(String s) => s.replaceAll('\ufeff', '').trim();
+
+  /// The raw body of a whole edition, `/quran/<edition>` (a few MB), to be
+  /// decoded off the main thread.
+  Future<List<int>> fetchEdition(String edition) async {
+    final http.Response res;
+    try {
+      res = await _client.get(Uri.parse('${Config.apiBase}/quran/$edition')).timeout(const Duration(seconds: 90));
+    } on Exception {
+      throw QuranApiException('Could not reach the server. Check your connection.');
+    }
+    if (res.statusCode != 200) throw QuranApiException('Server error (${res.statusCode})');
+    return res.bodyBytes;
+  }
 
   Future<dynamic> _get(String path) async {
     final http.Response res;

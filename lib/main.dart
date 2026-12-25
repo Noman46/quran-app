@@ -19,10 +19,7 @@ Future<void> main() async {
     androidNotificationOngoing: true,
   );
   final prefs = await SharedPreferences.getInstance();
-  runApp(ProviderScope(
-    overrides: [localStoreProvider.overrideWithValue(LocalStore(prefs))],
-    child: const QuranApp(),
-  ));
+  runApp(ProviderScope(overrides: [localStoreProvider.overrideWithValue(LocalStore(prefs))], child: const QuranApp()));
 }
 
 void _registerFontLicenses() {

@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'models.dart';
@@ -37,7 +39,8 @@ class LocalStore {
 
   /// Address of the tajweed check service, if set by hand.
   String? get tajweedServer => _prefs.getString('tajweedServer');
-  set tajweedServer(String? v) => v == null || v.isEmpty ? _prefs.remove('tajweedServer') : _prefs.setString('tajweedServer', v);
+  set tajweedServer(String? v) =>
+      v == null || v.isEmpty ? _prefs.remove('tajweedServer') : _prefs.setString('tajweedServer', v);
 
   String? get reciter => _prefs.getString('reciter');
   set reciter(String v) => _prefs.setString('reciter', v);
@@ -64,4 +67,31 @@ class LocalStore {
       [for (final e in verses.entries) '${e.key}:${e.value == MemoryStatus.memorized ? 'm' : 'l'}'].join(','),
     );
   }
+
+  /// Saved "My verses" items, as a JSON list.
+  List<Map<String, dynamic>> get myVerses {
+    final raw = _prefs.getString('myVerses');
+    if (raw == null || raw.isEmpty) return [];
+    return (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
+  }
+
+  set myVerses(List<Map<String, dynamic>> v) => _prefs.setString('myVerses', jsonEncode(v));
+
+  /// When each surah was last worked on (milliseconds since epoch).
+  Map<int, int> get activity {
+    final raw = _prefs.getString('activity');
+    if (raw == null || raw.isEmpty) return {};
+    return {for (final e in (jsonDecode(raw) as Map<String, dynamic>).entries) int.parse(e.key): e.value as int};
+  }
+
+  set activity(Map<int, int> v) =>
+      _prefs.setString('activity', jsonEncode({for (final e in v.entries) '${e.key}': e.value}));
+
+  /// Recent searches, newest first.
+  List<String> get recentSearches => _prefs.getStringList('recentSearches') ?? [];
+  set recentSearches(List<String> v) => _prefs.setStringList('recentSearches', v);
+
+  /// Surahs taken off "Memorizing now" by hand.
+  Set<int> get hiddenNow => {...?_prefs.getStringList('hiddenNow')?.map(int.parse)};
+  set hiddenNow(Set<int> v) => _prefs.setStringList('hiddenNow', [for (final s in v) '$s']);
 }
