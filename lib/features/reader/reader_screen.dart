@@ -8,6 +8,7 @@ import '../../core/providers.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../player/playback_controller.dart';
+import '../downloads/download_sheet.dart';
 import '../memorize/memorize_sheet.dart';
 import '../my/my_verses_dialog.dart';
 import '../practice/practice_sheet.dart';
@@ -519,6 +520,8 @@ class _PlayerBar extends ConsumerWidget {
                     ),
                   ),
                   const SizedBox(width: 8),
+                  // Whole surahs only: a passage is part of one.
+                  if (p == null) DownloadButton(surah),
                   FilterChip(
                     label: Text('${Config.translationLanguage} voice'),
                     // While memorizing, the block's own setting.

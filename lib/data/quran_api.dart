@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:http/http.dart' as http;
 
@@ -13,9 +14,13 @@ class QuranApiException implements Exception {
 }
 
 class QuranApi {
-  QuranApi([http.Client? client]) : _client = client ?? http.Client();
+  QuranApi([http.Client? client, this.directory]) : _client = client ?? http.Client();
 
   final http.Client _client;
+
+  /// The folder to keep the text in (in a `text` folder inside it), so
+  /// surahs opened once open again without a connection. Null keeps none.
+  final Future<Directory> Function()? directory;
 
   /// The Bismillah by each reciter, fetched once.
   final _bismillah = <String, Future<Verse>>{};
@@ -27,24 +32,25 @@ class QuranApi {
     Config.translationVoice,
   ];
 
-  Future<List<SurahInfo>> fetchSurahs() async {
-    final data = await _get('/surah') as List;
-    return [for (final s in data) SurahInfo.fromJson(s as Map<String, dynamic>)];
-  }
+  Future<List<SurahInfo>> fetchSurahs() => _load('/surah', (data) {
+    final surahs = [for (final s in data as List) SurahInfo.fromJson(s as Map<String, dynamic>)];
+    if (surahs.isEmpty) throw QuranApiException('The server sent no surahs');
+    return surahs;
+  });
 
   /// The verses of a surah in playing order. Every surah except Al-Fatihah
   /// (where the Bismillah is verse 1) and At-Tawbah (which has none) starts
   /// with the Bismillah as verse 0.
   Future<List<Verse>> fetchVerses(int surah, {String? reciter}) async {
     final r = reciter ?? Config.reciters.first.id;
-    final verses = _parse(await _get('/surah/$surah/editions/${_editions(r).join(',')}'), r);
+    final verses = await _load('/surah/$surah/editions/${_editions(r).join(',')}', (data) => _parse(data, r));
     if (surah == 1 || surah == 9) return verses;
 
     // The API prepends the Bismillah to the text of verse 1, but the audio
     // of verse 1 does not include it.
     final first = verses.first;
     return [
-      await (_bismillah[r] ??= _fetchBismillah(r)),
+      await _bismillahBy(r),
       Verse(
         number: first.number,
         arabic: stripBismillah(first.arabic),
@@ -56,8 +62,19 @@ class QuranApi {
     ];
   }
 
-  Future<Verse> _fetchBismillah(String reciter) async {
-    final ayah = await _get('/ayah/1:1/editions/${_editions(reciter).join(',')}') as List;
+  Future<Verse> _bismillahBy(String reciter) async {
+    try {
+      return await (_bismillah[reciter] ??= _fetchBismillah(reciter));
+    } on Object {
+      _bismillah.remove(reciter); // Try again next time.
+      rethrow;
+    }
+  }
+
+  Future<Verse> _fetchBismillah(String reciter) =>
+      _load('/ayah/1:1/editions/${_editions(reciter).join(',')}', (data) => _parseBismillah(data as List, reciter));
+
+  static Verse _parseBismillah(List<dynamic> ayah, String reciter) {
     Map<String, dynamic> of(String id) => ayah.cast<Map<String, dynamic>>().firstWhere(
       (a) => (a['edition'] as Map)['identifier'] == id,
       orElse: () => throw QuranApiException('Missing edition $id'),
@@ -114,6 +131,35 @@ class QuranApi {
 
   // The API's Arabic text of 1:1 starts with a byte-order mark.
   static String _clean(String s) => s.replaceAll('\ufeff', '').trim();
+
+  /// What [parse] makes of the data at [path]: from the copy on the device
+  /// if there is a good one (the text does not change), else from the
+  /// server, keeping a copy once it has parsed.
+  Future<T> _load<T>(String path, T Function(dynamic data) parse) async {
+    File? file;
+    try {
+      if (directory case final directory?) {
+        final dir = Directory('${(await directory()).path}/text');
+        await dir.create(recursive: true);
+        file = File('${dir.path}/${path.substring(1).replaceAll(RegExp(r'[^A-Za-z0-9._-]'), '_')}.json');
+        if (await file.exists()) return parse(jsonDecode(await file.readAsString()));
+      }
+    } on Object {
+      // No usable copy: get it from the server.
+    }
+    final data = await _get(path);
+    final result = parse(data);
+    try {
+      if (file != null) {
+        final part = File('${file.path}.part');
+        await part.writeAsString(jsonEncode(data), flush: true);
+        await part.rename(file.path);
+      }
+    } on Object {
+      // Not kept this time; it still works online.
+    }
+    return result;
+  }
 
   /// The raw body of a whole edition, `/quran/<edition>` (a few MB), to be
   /// decoded off the main thread.

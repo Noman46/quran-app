@@ -6,6 +6,8 @@ import '../../core/providers.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../player/playback_controller.dart';
+import '../downloads/downloads.dart';
+import '../downloads/downloads_screen.dart';
 import '../reader/reader_screen.dart';
 import '../reciters/reciter_picker.dart';
 import '../search/search_screen.dart';
@@ -27,6 +29,12 @@ class SurahListScreen extends ConsumerWidget {
             tooltip: 'Search',
             icon: const Icon(Icons.search),
             onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SearchScreen())),
+          ),
+          IconButton(
+            tooltip: 'Downloads',
+            icon: const Icon(Icons.download_outlined),
+            onPressed: () =>
+                Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const DownloadsScreen())),
           ),
           const ReciterButton(),
           const SizedBox(width: 4),
@@ -60,6 +68,8 @@ class _SurahList extends ConsumerWidget {
     // My memorization and special verses cards.
     final header = (lastSurah == null ? 0 : 1) + 2;
     final progress = ref.watch(progressProvider);
+    final reciter = ref.watch(reciterProvider).id;
+    final downloaded = ref.watch(downloadsProvider.select((d) => d.done));
 
     return ListView.separated(
       padding: const EdgeInsets.only(bottom: 24),
@@ -87,6 +97,19 @@ class _SurahList extends ConsumerWidget {
             TextSpan(
               children: [
                 TextSpan(text: '${s.meaning} · ${s.ayahCount} verses'),
+                if (downloaded.containsKey((surah: s.number, reciter: reciter)))
+                  WidgetSpan(
+                    alignment: PlaceholderAlignment.middle,
+                    child: Padding(
+                      padding: const EdgeInsets.only(left: 6),
+                      child: Icon(
+                        Icons.download_done,
+                        size: 16,
+                        color: theme.colorScheme.primary,
+                        semanticLabel: 'Downloaded',
+                      ),
+                    ),
+                  ),
                 if (p.memorized + p.learning > 0)
                   TextSpan(
                     text: done ? '\nMemorized' : '\nMemorized ${p.memorized} / ${s.ayahCount}',

@@ -11,6 +11,7 @@ import 'package:just_audio/just_audio.dart';
 import 'package:path_provider/path_provider.dart';
 
 import '../core/config.dart';
+import '../core/providers.dart';
 
 /// Verse audio kept on the device: the verses about to play are downloaded
 /// ahead ([prefetch]), and stay for replaying until the cache is full, when
@@ -18,12 +19,8 @@ import '../core/config.dart';
 ///
 /// Files are named after their address, e.g. `128_ar.alafasy_262.mp3`.
 class AudioCache {
-  AudioCache({
-    required this.directory,
-    http.Client? client,
-    this.limit = Config.audioCacheLimit,
-    this.concurrency = 3,
-  }) : _client = client ?? http.Client();
+  AudioCache({required this.directory, http.Client? client, this.limit = Config.audioCacheLimit, this.concurrency = 3})
+    : _client = client ?? http.Client();
 
   /// The folder the cache lives in (in an `audio` folder inside it).
   final Future<Directory> Function() directory;
@@ -49,6 +46,9 @@ class AudioCache {
 
   /// Files that may not be removed to make room: the ones about to play.
   var _protected = <String>{};
+
+  /// Files of downloaded surahs: never removed to make room.
+  var pinned = <String>{};
 
   /// File name to size and when last used; read from the folder when first
   /// needed.
@@ -165,11 +165,14 @@ class AudioCache {
     final index = await _loadIndex();
     var total = index.values.fold(0, (n, e) => n + e.size);
     if (total <= limit) return;
+    // Downloaded surahs stay, so make room within what they leave.
+    final kept = _sum(index, pinned);
+    final target = kept + (limit - kept) * 0.9;
     final oldest = index.entries.toList()..sort((a, b) => a.value.used.compareTo(b.value.used));
     final d = (await dir).path;
     for (final e in oldest) {
-      if (total <= limit * 0.9) break;
-      if (_protected.contains(e.key) || _inFlight.containsKey(e.key)) continue;
+      if (total <= target) break;
+      if (pinned.contains(e.key) || _protected.contains(e.key) || _inFlight.containsKey(e.key)) continue;
       try {
         await File('$d/${e.key}').delete();
       } on FileSystemException {
@@ -180,15 +183,54 @@ class AudioCache {
     }
   }
 
+  static int _sum(Map<String, ({int size, DateTime used})> index, Iterable<String> names) =>
+      names.fold(0, (n, name) => n + (index[name]?.size ?? 0));
+
+  /// Bytes used by the files called [names].
+  Future<int> sizeOf(Iterable<String> names) async => _sum(await _loadIndex(), names);
+
+  /// About how many bytes [urls] take, counting what is on the device
+  /// already. Asks the server for the size of a spread of them only, as a
+  /// long surah has hundreds. Throws if it cannot tell.
+  Future<int> estimate(List<String> urls, {int samples = 24}) async {
+    if (urls.isEmpty) return 0;
+    final n = urls.length < samples ? urls.length : samples;
+    var next = 0, total = 0;
+    // A few at a time: opening a connection for each is slower than reusing
+    // them.
+    Future<void> work() async {
+      while (next < n) {
+        final url = urls[next++ * urls.length ~/ n];
+        final size = await _sizeAt(url);
+        total += size;
+      }
+    }
+
+    await Future.wait([for (var i = 0; i < 4; i++) work()]);
+    return total * urls.length ~/ n;
+  }
+
+  Future<int> _sizeAt(String url) async {
+    if ((await _loadIndex())[nameFor(url)] case final entry?) return entry.size;
+    final res = await _client.head(Uri.parse(url)).timeout(const Duration(seconds: 20));
+    final length = int.tryParse(res.headers['content-length'] ?? '');
+    if (res.statusCode != 200 || length == null) throw HttpException('No size for the audio', uri: Uri.parse(url));
+    return length;
+  }
+
   /// Bytes used on the device.
   Future<int> usage() async => (await _loadIndex()).values.fold<int>(0, (n, e) => n + e.size);
 
-  /// Removes every file not being downloaded.
-  Future<void> clear() async {
+  /// Removes every file but those of downloaded surahs and those about to
+  /// play or being downloaded.
+  Future<void> clear() async => remove([...(await _loadIndex()).keys]);
+
+  /// Removes the files called [names], with the same exceptions.
+  Future<void> remove(Iterable<String> names) async {
     final index = await _loadIndex();
     final d = (await dir).path;
-    for (final name in [...index.keys]) {
-      if (_inFlight.containsKey(name)) continue;
+    for (final name in names) {
+      if (pinned.contains(name) || _protected.contains(name) || _inFlight.containsKey(name)) continue;
       try {
         await File('$d/$name').delete();
       } on FileSystemException {
@@ -222,7 +264,12 @@ class AudioCache {
   }
 }
 
-final audioCacheProvider = Provider<AudioCache>((ref) => AudioCache(directory: getApplicationSupportDirectory));
+final audioCacheProvider = Provider<AudioCache>(
+  (ref) => AudioCache(directory: getApplicationSupportDirectory)
+    // From the start, so nothing downloaded is removed before the list of
+    // downloads is first shown.
+    ..pinned = {for (final d in ref.read(localStoreProvider).downloads) ...(d['files'] as List).cast<String>()},
+);
 
 /// A verse's audio, played from the device when it is there (or about to
 /// be, being downloaded ahead), else streamed from the server. Resolved

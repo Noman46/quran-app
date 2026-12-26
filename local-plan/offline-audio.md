@@ -1,7 +1,7 @@
 # Offline audio — storage and pre-loading
 
-Status (2026-12-25): pre-loading and the 1 GB cache are built (1.7.0).
-Downloading whole surahs for offline is not built yet.
+Status (2026-12-26): pre-loading and the 1 GB cache (1.7.0) and downloading
+surahs for offline (1.8.0) are built.
 
 ## Measured sizes (sampled 250 verses across the Quran, 2026-12-25)
 
@@ -29,12 +29,20 @@ Downloading whole surahs for offline is not built yet.
 - Files: `Application Support/audio/<bitrate>_<edition>_<n>.mp3`.
 - Code: `lib/player/audio_cache.dart`; tests: `test/audio_cache_test.dart`.
 
-## Next: downloads for offline (to confirm)
+## Built (1.8.0): downloads for offline
 
-- Download button per surah (size shown first), current reciter, English
-  included; downloaded files are kept apart from the 1 GB pre-load cache or
-  pinned so they are never removed automatically.
-- Downloads screen: what is downloaded, space used against the limit,
-  delete per surah / all; refuse a download that would exceed the limit.
-- Open questions: whole-Quran "Download all"? English always included?
-  "Smaller files" (64 kbps) where the reciter has them?
+- Per surah, chosen reciter, English always included; size estimated from a
+  spread of its files (Al-Baqarah by Parhizgar: 74 MB estimated, 83 MB real).
+- Files live in the same folder as the pre-load cache but are pinned, so they
+  are never removed to make room. One 1 GB limit covers both; a download that
+  would not fit is refused.
+- One surah downloads at a time, the app must stay open; trying again carries
+  on from the files already there.
+- The surah list and the text of opened surahs are kept in
+  `Application Support/text/`, else nothing would open offline.
+- Code: `lib/features/downloads/`; tests: `test/downloads_test.dart`.
+
+## Left out
+
+- "Download all": the whole Quran does not fit in 1 GB (~2.1 GB with Alafasy).
+- Downloading with the app closed; smaller 64 kbps files.

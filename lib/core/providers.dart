@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:path_provider/path_provider.dart';
 
 import '../data/local_store.dart';
 import '../data/models.dart';
@@ -7,7 +8,7 @@ import 'config.dart';
 
 final localStoreProvider = Provider<LocalStore>((ref) => throw UnimplementedError('override in main'));
 
-final quranApiProvider = Provider<QuranApi>((ref) => QuranApi());
+final quranApiProvider = Provider<QuranApi>((ref) => QuranApi(null, getApplicationSupportDirectory));
 
 final surahsProvider = FutureProvider<List<SurahInfo>>((ref) => ref.watch(quranApiProvider).fetchSurahs());
 

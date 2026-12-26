@@ -87,6 +87,15 @@ class LocalStore {
   set activity(Map<int, int> v) =>
       _prefs.setString('activity', jsonEncode({for (final e in v.entries) '${e.key}': e.value}));
 
+  /// Surahs downloaded to listen to offline, as a JSON list.
+  List<Map<String, dynamic>> get downloads {
+    final raw = _prefs.getString('downloads');
+    if (raw == null || raw.isEmpty) return [];
+    return (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
+  }
+
+  set downloads(List<Map<String, dynamic>> v) => _prefs.setString('downloads', jsonEncode(v));
+
   /// Recent searches, newest first.
   List<String> get recentSearches => _prefs.getStringList('recentSearches') ?? [];
   set recentSearches(List<String> v) => _prefs.setStringList('recentSearches', v);

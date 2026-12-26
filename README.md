@@ -38,6 +38,12 @@ is Saheeh International in English, read by Ibrahim Walk.
   download ahead, so playback does not wait on a weak connection. Played
   verses stay on the device for replaying, up to 1 GB, oldest removed first
   (`lib/player/audio_cache.dart`, see `local-plan/offline-audio.md`).
+- Downloads: the button beside "English voice" in a surah downloads its
+  Arabic (in the chosen reciter) and English audio, with the size shown
+  first; it then opens and plays without a connection. The Downloads screen
+  (home screen) shows the space used and deletes downloads. They count
+  toward the 1 GB, but are never removed by themselves. The text of every
+  surah opened is kept too (`lib/features/downloads/`).
 - Search (🔍 on the home screen and in the reader), as you type: surah
   names in any spelling or with small typos (rehman, baqra, kahaf), numbers
   and meanings; verse references (2:255, 55 10-11, kahf 1-10); special and
