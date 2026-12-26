@@ -8,11 +8,13 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'app.dart';
 import 'core/providers.dart';
 import 'data/local_store.dart';
+import 'player/media_buttons.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   _registerFontLicenses();
   // Keeps audio playing with the screen off and adds lock-screen controls.
+  installMediaButtons();
   await JustAudioBackground.init(
     androidNotificationChannelId: 'com.quranapp.quran_app.channel.audio',
     androidNotificationChannelName: 'Quran playback',

@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/providers.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
+import '../../player/playback_controller.dart';
 import '../my/my_memorization.dart';
 import '../reader/reader_screen.dart';
 import '../special/passage_screen.dart';
@@ -13,12 +14,14 @@ import '../special/special_data.dart';
 import '../special/special_list_screen.dart' show locationOf;
 import 'quran_text_store.dart';
 import 'search_engine.dart';
+import 'spoken_query.dart';
+import 'voice_sheet.dart';
 
 /// Search as you type: surahs by name in any spelling, verse references
 /// (2:255, kahf 10), special and saved verses, and the words of the
 /// translation or the Arabic.
 class SearchScreen extends ConsumerStatefulWidget {
-  const SearchScreen({super.key, this.within, this.onOpenHere});
+  const SearchScreen({super.key, this.within, this.onOpenHere, this.handsFree = false});
 
   /// The surah open in the reader, if search was opened from one: offers
   /// to search only in it.
@@ -27,6 +30,10 @@ class SearchScreen extends ConsumerStatefulWidget {
   /// Shows a verse of [within] in the reader it was opened from, instead of
   /// opening another.
   final void Function(int verse)? onOpenHere;
+
+  /// Opened by the voice button of a headset: listens right away, and plays
+  /// the surah or verse asked for, as the phone may be locked in a pocket.
+  final bool handsFree;
 
   @override
   ConsumerState<SearchScreen> createState() => _SearchScreenState();
@@ -48,6 +55,53 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
     // Start getting the text right away, so it is ready by the time a word
     // is typed.
     ref.read(quranTextProvider);
+    if (widget.handsFree) WidgetsBinding.instance.addPostFrameCallback((_) => unawaited(_speak()));
+  }
+
+  Future<void> _speak() async {
+    FocusScope.of(context).unfocus();
+    final said = await showVoiceSheet(context, ref);
+    if (said == null || !mounted) return;
+    var surahs = const <SurahInfo>[];
+    try {
+      // Still loading if the button has just started the app.
+      surahs = await ref.read(surahsProvider.future);
+    } on Exception {
+      // Offline on the first run: only the words can be searched.
+    }
+    if (!mounted) return;
+    final query = spokenQuery(said, surahs);
+    _setQuery(query);
+    if (widget.handsFree) await _playSpoken(query, surahs);
+  }
+
+  /// Plays what was asked for, if that is clear; else the results stay.
+  Future<void> _playSpoken(String query, List<SurahInfo> surahs) async {
+    final target = spokenTarget(query, surahs);
+    if (target == null) return;
+    final surah = target.surah;
+    try {
+      final verses = await ref.read(versesProvider(surah.number).future);
+      if (!mounted || _query != query) return;
+      final at = verses.indexWhere((v) => v.number == target.from);
+      if (at < 0) return;
+      final player = ref.read(playbackProvider.notifier);
+      // "Kahf 1 to 10" stops after verse 10; "Kahf 10" plays on from there.
+      final last = target.to > target.from && target.to < surah.ayahCount
+          ? verses.indexWhere((v) => v.number == target.to)
+          : -1;
+      unawaited(last < 0 ? player.start(surah, verses, at) : player.playPassage(surah, verses, at, last));
+      ref.read(recentSearchesProvider.notifier).add(query);
+      unawaited(
+        Navigator.of(context).pushReplacement(
+          MaterialPageRoute<void>(
+            builder: (_) => ReaderScreen(surah: surah, atVerse: target.from == 1 ? null : target.from),
+          ),
+        ),
+      );
+    } on Exception {
+      // Offline and not on the device; the results are still there to open.
+    }
   }
 
   @override
@@ -113,7 +167,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
         titleSpacing: 0,
         title: TextField(
           controller: _field,
-          autofocus: true,
+          autofocus: !widget.handsFree,
           autocorrect: false,
           enableSuggestions: false,
           textInputAction: TextInputAction.search,
@@ -133,6 +187,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
         actions: [
           if (_field.text.isNotEmpty || _query.isNotEmpty)
             IconButton(tooltip: 'Clear', icon: const Icon(Icons.close), onPressed: () => _setQuery('')),
+          IconButton(tooltip: 'Search by voice', icon: const Icon(Icons.mic_none), onPressed: _speak),
         ],
       ),
       body: Column(

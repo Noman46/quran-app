@@ -9,6 +9,7 @@ import '../core/providers.dart';
 import '../data/models.dart';
 import '../features/my/my_memorization.dart';
 import 'audio_cache.dart';
+import 'media_buttons.dart';
 
 typedef LastPosition = ({int surah, int verse});
 
@@ -200,7 +201,13 @@ class PlaybackController extends Notifier<PlaybackState> {
       _player.errorStream.listen((_) => state = state.copyWith(error: _audioError)),
     ];
     ref.listen(reciterProvider, (_, _) => unawaited(_changeReciter()));
+    mediaButtons
+      ..onNext = (() => unawaited(pressNext()))
+      ..onPrevious = (() => unawaited(pressPrevious()));
     ref.onDispose(() {
+      mediaButtons
+        ..onNext = null
+        ..onPrevious = null;
       for (final s in subs) {
         s.cancel();
       }
@@ -240,6 +247,8 @@ class PlaybackController extends Notifier<PlaybackState> {
   void togglePlay() => _player.playing ? _player.pause() : unawaited(_player.play());
 
   Future<void> pause() => _player.pause();
+
+  void resume() => unawaited(_player.play());
 
   Future<void> jumpTo(int verseIndex) async {
     if (_loading || verseIndex < 0 || verseIndex >= state.verses.length) return;
@@ -334,9 +343,60 @@ class PlaybackController extends Notifier<PlaybackState> {
   /// when already at the start. Stays within the block being memorized.
   Future<void> previous() {
     final first = _tracks.indexWhere((t) => t.verse == state.verseIndex);
-    final atStart = _index == first && _player.position < const Duration(seconds: 2);
+    final atStart = _index == first && _player.position < const Duration(seconds: 3);
     final firstVerse = state.range?.start ?? 0;
     return jumpTo(atStart && state.verseIndex > firstVerse ? state.verseIndex - 1 : state.verseIndex);
+  }
+
+  final _presses = PressCounter();
+  bool _changingSurah = false;
+
+  /// Presses of the same button in a row that change the surah.
+  static const _surahPresses = 3;
+
+  /// The next button of headphones or the lock screen: the next verse, and
+  /// from the last verse the next surah; the third quick press goes to the
+  /// next surah from anywhere. A block or passage is not left by accident:
+  /// inside one it only moves between its verses.
+  Future<void> pressNext() async {
+    if (state.surah == null) return;
+    final surah = _presses.press('next', DateTime.now()) >= _surahPresses;
+    if (state.range == null && (surah || state.verseIndex >= lastReachable)) return _changeSurah(1);
+    await next();
+  }
+
+  /// The previous button: the start of the verse, or the verse before when
+  /// already there; the third quick press goes to the previous surah.
+  Future<void> pressPrevious() async {
+    if (state.surah == null) return;
+    final surah = _presses.press('previous', DateTime.now()) >= _surahPresses;
+    if (state.range == null && surah) return _changeSurah(-1);
+    await previous();
+  }
+
+  /// Moves to the start of the surah [by] places away, playing on if it was
+  /// playing. Stays where it is if there is none, or it cannot be fetched.
+  Future<void> _changeSurah(int by) async {
+    final from = state.surah;
+    if (from == null || _changingSurah) return;
+    _changingSurah = true;
+    _presses.reset();
+    try {
+      const wait = Duration(seconds: 15);
+      final surahs = await ref.read(surahsProvider.future).timeout(wait);
+      final to = surahs.where((s) => s.number == from.number + by).firstOrNull;
+      if (to == null) return;
+      final verses = await ref.read(versesProvider(to.number).future).timeout(wait);
+      // Something else was chosen in the meantime.
+      if (state.surah?.number != from.number || state.range != null) return;
+      final wasPlaying = _player.playing;
+      state = state.copyWith(surah: to, verses: verses, verseIndex: 0, inTranslation: false, clearRange: true);
+      if (await _load(0) && wasPlaying) unawaited(_player.play());
+    } on Exception {
+      // Offline and not on the device: carry on with this surah.
+    } finally {
+      _changingSurah = false;
+    }
   }
 
   Future<void> setSpeed(double speed) async {

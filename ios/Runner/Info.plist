@@ -74,7 +74,9 @@
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>Send your recitation to the tajweed checker on your computer.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Record yourself reciting a verse, to compare it with the reciter.</string>
+	<string>Record yourself reciting a verse, to compare it with the reciter, and search by voice.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Turn what you say into a search.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>audio</string>

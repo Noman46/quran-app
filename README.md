@@ -44,6 +44,13 @@ is Saheeh International in English, read by Ibrahim Walk.
   (home screen) shows the space used and deletes downloads. They count
   toward the 1 GB, but are never removed by themselves. The text of every
   surah opened is kept too (`lib/features/downloads/`).
+- Headphone and lock-screen buttons: next and previous move by verse, and on
+  from the last verse to the next surah; three quick presses change the surah
+  from anywhere (`lib/player/media_buttons.dart`).
+- Voice search: the mic in the search, in English or Arabic, through the
+  phone's own speech recognition. On Android the voice button of a headset can
+  open it too, and then plays the surah or verse asked for
+  (`lib/features/search/voice_sheet.dart`, `VoiceCommandActivity.kt`).
 - Search (🔍 on the home screen and in the reader), as you type: surah
   names in any spelling or with small typos (rehman, baqra, kahaf), numbers
   and meanings; verse references (2:255, 55 10-11, kahf 1-10); special and
